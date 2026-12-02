@@ -18,19 +18,19 @@ const CATS=[
 
 const T={
   es:{kicker:"Dead by Daylight · Sobreviviente",titulo:"40 combos de ventajas para Sobreviviente",
-      sub:"Las mejores parejas de ventajas, explicadas en corto. Pasa el ratón (o toca) cada icono para ver su efecto oficial.",
+      sub:"Las mejores parejas de ventajas, explicadas en corto. Toca cualquier ventaja para desplegar su efecto oficial.",
       parche:"Efectos del parche 10.3.0",verVideo:"▶ Video original (CallMeOriginall)",
       todas:"Todas",buscar:"Buscar ventaja o personaje…",combos:"combos",verEn:"Ver en el video",
-      vacio:"Ningún combo coincide con la búsqueda.",general:"General (todos)",
+      vacio:"Ningún combo coincide con la búsqueda.",general:"General (todos)",general2:"Ventaja general · todos los sobrevivientes",de:"Ventaja de",verEfecto:"Ver efecto",cerrar:"Cerrar",efecto:"Efecto oficial · valores de nivel 1/2/3 · parche 10.3.0",
       indiceT:"Elige la sección",indiceS:"Toca una fila para ir a esa sección, o un par de iconos para ir directo al combo.",
       thSec:"Sección",thCombos:"Combos (toca uno para ir)",thN:"Nº",verTodas:"Ver las 40 combinaciones",arriba:"↑ Secciones",
       pie1:'Combos del video <a href="'+VIDEO+'" target="_blank" rel="noopener">«40 of the BEST Survivor Perk Combinations in Dead By Daylight»</a> de CallMeOriginall (20-nov-2026). Nombres y efectos: texto oficial del juego en español e inglés (parche 10.3.0), con términos de México.',
       pie2:"Dead by Daylight, iconos e imágenes © Behaviour Interactive. Iconos vía la wiki oficial de DBD; datos vía dbd.tricky.lol. Guía de fans sin relación oficial."},
   en:{kicker:"Dead by Daylight · Survivor",titulo:"40 Survivor Perk Combos",
-      sub:"The best perk pairs, explained short. Hover (or tap) any icon to see its official effect.",
+      sub:"The best perk pairs, explained short. Click any perk to expand its official effect.",
       parche:"Effects from patch 10.3.0",verVideo:"▶ Original video (CallMeOriginall)",
       todas:"All",buscar:"Search perk or character…",combos:"combos",verEn:"Watch in video",
-      vacio:"No combo matches your search.",general:"General (all)",
+      vacio:"No combo matches your search.",general:"General (all)",general2:"General perk · all survivors",de:"Perk of",verEfecto:"See effect",cerrar:"Close",efecto:"Official effect · tier 1/2/3 values · patch 10.3.0",
       indiceT:"Pick a section",indiceS:"Tap a row to jump to that section, or an icon pair to jump straight to the combo.",
       thSec:"Section",thCombos:"Combos (tap one to jump)",thN:"#",verTodas:"See all 40 combos",arriba:"↑ Sections",
       pie1:'Combos from <a href="'+VIDEO+'" target="_blank" rel="noopener">"40 of the BEST Survivor Perk Combinations in Dead By Daylight"</a> by CallMeOriginall (Nov 20, 2026). Names and effects: official in-game text in English and Spanish (patch 10.3.0).',
@@ -49,9 +49,10 @@ function owner(p){return p.o==="General"?T[lang].general:p.o;}
 
 function perkHTML(id){
   const p=VENTAJAS[id], a=lang==="es"?p.es:p.en, b=lang==="es"?p.en:p.es;
-  return '<button class="perk" type="button" data-id="'+id+'" aria-label="'+esc(a)+'">'+
+  return '<button class="perk" type="button" data-id="'+id+'" aria-expanded="false" aria-label="'+esc(a)+'">'+
     '<span class="rombo"><img src="'+p.img+'" alt="" loading="lazy" width="88" height="88"></span>'+
-    '<span class="pn">'+esc(a)+'</span><span class="pn2">'+esc(b)+'</span><span class="po">'+esc(owner(p))+'</span></button>';
+    '<span class="pn">'+esc(a)+'</span><span class="pn2">'+esc(b)+'</span><span class="po">'+esc(owner(p))+'</span>'+
+    '<span class="ver-ef">'+T[lang].verEfecto+' <i>▾</i></span></button>';
 }
 
 function coincide(c){
@@ -101,6 +102,7 @@ function render(){
           '<div class="combo-top"><span class="combo-n">#'+String(c.n).padStart(2,"0")+'</span>'+
           '<a class="t" href="'+VIDEO+'&t='+seg(c.t)+'s" target="_blank" rel="noopener" title="'+t.verEn+'">'+c.t+'</a></div>'+
           '<div class="par">'+perkHTML(c.p[0])+'<span class="mas">+</span>'+perkHTML(c.p[1])+'</div>'+
+          '<div class="despl"><div class="despl-in"></div></div>'+
           '<ul>'+c[lang].map(x=>'<li>'+esc(x)+'</li>').join("")+'</ul>'+
           (nota?'<p class="nota">'+esc(nota)+'</p>':"")+
         '</article>';}).join("")+'</div></section>';
@@ -108,38 +110,48 @@ function render(){
   $("#vacio").hidden=total>0;
 }
 
-// ficha emergente
-const ficha=$("#ficha");
-let fijo=null;
-function mostrar(btn){
-  const p=VENTAJAS[btn.dataset.id], a=lang==="es"?p.es:p.en, b=lang==="es"?p.en:p.es;
-  ficha.innerHTML='<h3>'+esc(a)+'</h3><div class="alt">'+esc(b)+'</div><div class="due">'+esc(owner(p))+'</div><div class="desc">'+(lang==="es"?p.de:p.dn)+'</div>';
-  ficha.hidden=false;
-  const r=btn.getBoundingClientRect(), w=ficha.offsetWidth, h=ficha.offsetHeight;
-  let x=r.left+r.width/2-w/2; x=Math.max(10,Math.min(x,innerWidth-w-10));
-  let y=r.bottom+8; if(y+h>innerHeight-10) y=Math.max(10,r.top-h-8);
-  ficha.style.left=x+"px"; ficha.style.top=y+"px";
+// panel desplegable de ventaja
+let abierto=null; // botón .perk activo
+function detalleHTML(id){
+  const t=T[lang], p=VENTAJAS[id], a=lang==="es"?p.es:p.en, b=lang==="es"?p.en:p.es;
+  return '<div class="det">'+
+    '<div class="det-cab"><span class="rombo det-rombo"><img src="'+p.img+'" alt=""></span>'+
+    '<div class="det-tit"><span class="det-tag">'+(p.o==="General"?t.general2:t.de+' '+esc(p.o))+'</span>'+
+    '<h3>'+esc(a)+'</h3><span class="det-en">'+esc(b)+'</span></div>'+
+    '<button class="det-x" type="button" aria-label="'+t.cerrar+'">✕</button></div>'+
+    '<div class="det-desc">'+(lang==="es"?p.de:p.dn)+'</div>'+
+    '<div class="det-pie">'+t.efecto+'</div></div>';
 }
-function ocultar(){ficha.hidden=true;fijo=null;}
-const fino=matchMedia("(hover:hover)").matches;
-document.addEventListener("mouseover",e=>{const b=e.target.closest(".perk");if(b&&fino&&!fijo)mostrar(b);});
-document.addEventListener("mouseout",e=>{const b=e.target.closest(".perk");if(b&&fino&&!fijo&&!b.contains(e.relatedTarget))ficha.hidden=true;});
-document.addEventListener("focusin",e=>{const b=e.target.closest(".perk");if(b)mostrar(b);});
-document.addEventListener("focusout",e=>{if(e.target.closest(".perk")&&!fijo)ficha.hidden=true;});
+function cerrar(){
+  if(!abierto) return;
+  const card=abierto.closest(".combo"), d=card.querySelector(".despl");
+  d.classList.remove("abierto"); abierto.classList.remove("activa"); abierto.setAttribute("aria-expanded","false");
+  card.classList.remove("con-det"); abierto=null;
+}
+function abrir(btn){
+  if(abierto===btn){cerrar();return;}
+  cerrar();
+  const card=btn.closest(".combo"), d=card.querySelector(".despl"), idx=[...card.querySelectorAll(".perk")].indexOf(btn);
+  d.querySelector(".despl-in").innerHTML=detalleHTML(btn.dataset.id);
+  d.style.setProperty("--fx",idx===0?"25%":"75%");
+  btn.classList.add("activa"); btn.setAttribute("aria-expanded","true"); card.classList.add("con-det");
+  void d.offsetWidth; d.classList.add("abierto"); abierto=btn;
+  setTimeout(()=>{const r=d.getBoundingClientRect();if(r.bottom>innerHeight-10)d.scrollIntoView({block:"nearest",behavior:"smooth"});},260);
+}
 document.addEventListener("click",e=>{
+  if(e.target.closest(".det-x")){cerrar();return;}
   const b=e.target.closest(".perk");
-  if(b){ if(fijo===b){ocultar();} else {fijo=b;mostrar(b);} return; }
+  if(b){abrir(b);return;}
   const m=e.target.closest("[data-c]");
   if(m){e.preventDefault();irCombo(+m.dataset.c);return;}
   const fila=e.target.closest("tr[data-sec]");
   if(fila){irSeccion(fila.dataset.sec);return;}
   const f=e.target.closest("[data-f]");
-  if(f){filtro=f.dataset.f;render();if(filtro!=="todas"){const s=document.getElementById(filtro);if(s)s.scrollIntoView({block:"start"});}return;}
+  if(f){filtro=f.dataset.f;abierto=null;render();if(filtro!=="todas"){const s=document.getElementById(filtro);if(s)s.scrollIntoView({block:"start"});}return;}
   const l=e.target.closest("[data-lang]");
-  if(l){lang=l.dataset.lang;localStorage.setItem("dbd-lang",lang);ocultar();render();return;}
-  if(fijo) ocultar();
+  if(l){lang=l.dataset.lang;localStorage.setItem("dbd-lang",lang);abierto=null;render();return;}
 });
-addEventListener("scroll",()=>{if(!ficha.hidden)ocultar();$("#arriba").classList.toggle("ver",$("#indice").getBoundingClientRect().bottom<0);},{passive:true});
+addEventListener("scroll",()=>{$("#arriba").classList.toggle("ver",$("#indice").getBoundingClientRect().bottom<0);},{passive:true});
 addEventListener("keydown",e=>{const fila=e.target.closest&&e.target.closest("tr[data-sec]");if(fila&&(e.key==="Enter"||e.key===" ")){e.preventDefault();irSeccion(fila.dataset.sec);}});
 function irSeccion(k){
   filtro=k;texto="";$("#buscar").value="";render();
@@ -154,7 +166,7 @@ function irCombo(n){
   el.scrollIntoView({block:"center"});
   el.classList.remove("brillo");void el.offsetWidth;el.classList.add("brillo");
 }
-addEventListener("keydown",e=>{if(e.key==="Escape")ocultar();});
+addEventListener("keydown",e=>{if(e.key==="Escape")cerrar();});
 $("#buscar").addEventListener("input",e=>{texto=norm(e.target.value.trim());render();});
 
 render();
