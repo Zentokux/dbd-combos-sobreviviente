@@ -1,0 +1,644 @@
+[
+ {
+  "t": "0:00",
+  "cat": "persecucion",
+  "p": [
+   "AnyMeansNecessary",
+   "S39P02"
+  ],
+  "es": [
+   "Pon la Trampa química en una tarima de pie, levántala con Cueste lo que cueste y tírala otra vez en la persecución.",
+   "El asesino no suele ver la trampa ya puesta y patea la tarima: queda entorpecido y ganas distancia gratis."
+  ],
+  "en": [
+   "Set Chemical Trap on a standing pallet, pick it back up with Any Means Necessary and drop it again mid-chase.",
+   "Killers rarely notice a pre-placed trap, kick the pallet and get Hindered: free distance."
+  ]
+ },
+ {
+  "t": "0:23",
+  "cat": "rescate",
+  "p": [
+   "S36P01",
+   "Empathy"
+  ],
+  "es": [
+   "Empatía te muestra al compañero herido; síguelo para preparar salvadas con linterna.",
+   "Si el asesino lo carga mirándote, lo cegas y Jugador secundario te da la celeridad para escapar."
+  ],
+  "en": [
+   "Empathy shows injured teammates; follow them to set up flashlight saves.",
+   "If the killer picks up facing you, blind them and Background Player gives you the burst to get away."
+  ]
+ },
+ {
+  "t": "0:40",
+  "cat": "persecucion",
+  "p": [
+   "S26P03",
+   "S32P01"
+  ],
+  "es": [
+   "Pon las dos trampas en un generador junto a un buen bucle.",
+   "Si el asesino deja la persecución para patearlo, la Mina explosiva lo aturde; si no, el Interceptor te da información toda la persecución."
+  ],
+  "en": [
+   "Place both traps on a generator next to a strong loop.",
+   "If the killer stops chase to kick it, Blast Mine stuns them; if not, Wiretap feeds you info the whole chase."
+  ]
+ },
+ {
+  "t": "1:03",
+  "cat": "antituneleo",
+  "p": [
+   "S36P02",
+   "Sprint_Burst"
+  ],
+  "es": [
+   "Al ser enganchado se quita el Agotamiento: al desengancharte, Esprint salta solo al correr.",
+   "Torrente de sangre te deja usar Esprint una segunda vez: mucha ventaja contra el tuneleo."
+  ],
+  "en": [
+   "Getting hooked clears Exhaustion, so Sprint Burst fires as soon as you run after the unhook.",
+   "Blood Rush lets you use Sprint Burst a second time: a huge head start against tunneling."
+  ]
+ },
+ {
+  "t": "1:24",
+  "cat": "antislug",
+  "p": [
+   "BuckleUp",
+   "SelfSufficient"
+  ],
+  "es": [
+   "Inquebrantable te levanta del suelo contra el asesino que deja agonizantes.",
+   "Sujétate te da celeridad al levantarte: llegas a recoger a otro compañero o a salvar del gancho."
+  ],
+  "en": [
+   "Unbreakable picks you up against slugging killers.",
+   "Buckle Up gives you Haste when you get up: reach another slugged teammate or a hook save."
+  ]
+ },
+ {
+  "t": "1:41",
+  "cat": "rescate",
+  "p": [
+   "S40P01",
+   "Fixated"
+  ],
+  "es": [
+   "Con linterna caminas; Fijación sube tu velocidad al caminar y Campeón de la luz la sube al usar la linterna.",
+   "Cegas casi a velocidad de carrera: recargas Agotamiento sin perder distancia."
+  ],
+  "en": [
+   "Using a flashlight forces you to walk; Fixated and Champion of Light both speed that up.",
+   "You blind almost at running speed and can recover Exhaustion without losing distance."
+  ]
+ },
+ {
+  "t": "2:13",
+  "cat": "antislug",
+  "p": [
+   "S48P01",
+   "SoulGuard"
+  ],
+  "es": [
+   "Te levantas con Convicción cuando quieras y Salvaguarda de alma te da Resistencia para no caer al instante.",
+   "Ve a caer bajo una tarima segura; en el final, levántate y sal por la puerta mientras un compañero distrae."
+  ],
+  "en": [
+   "Pick yourself up with Conviction anytime; Soul Guard's Endurance stops an instant down.",
+   "Go down again somewhere safe like under a pallet; in endgame, get up and walk out the gate while a teammate stalls."
+  ]
+ },
+ {
+  "t": "2:47",
+  "cat": "persecucion",
+  "p": [
+   "DeadHard",
+   "S37P02"
+  ],
+  "es": [
+   "Cada Fajador te deja en Herida profunda (estado de curarse la herida).",
+   "Con Herida profunda, Hecho para esto te da 3 % de celeridad: valor pasivo toda la partida."
+  ],
+  "en": [
+   "Every Dead Hard leaves you in the Deep Wound (mending) state.",
+   "While mending, Made for This gives you 3% Haste: passive value all match."
+  ]
+ },
+ {
+  "t": "3:07",
+  "cat": "antituneleo",
+  "p": [
+   "DecisiveStrike",
+   "S38P03"
+  ],
+  "es": [
+   "Usa Giro argumental delante del asesino: o te carga y le das Golpe decisivo, o esperas y te curas por completo.",
+   "Le haces perder mucho tiempo. No sirve en el final de partida ni si tiene ofrenda de sacrificio (mori)."
+  ],
+  "en": [
+   "Plot Twist right in front of the killer: they pick you up and eat Decisive Strike, or wait and you fully heal.",
+   "Wastes a lot of killer time. One half doesn't work in endgame, and it's weak if the killer has a Mori."
+  ]
+ },
+ {
+  "t": "3:33",
+  "cat": "curacion",
+  "p": [
+   "S30P02",
+   "Solidarity"
+  ],
+  "es": [
+   "Conexión empática muestra tu posición a los heridos para que vengan a ti.",
+   "Solidaridad te cura mientras curas a otros: el equipo pierde menos tiempo curándose."
+  ],
+  "en": [
+   "Empathic Connection shows your location to injured survivors so they come to you.",
+   "Solidarity heals you while you heal others: less team time spent resetting."
+  ]
+ },
+ {
+  "t": "3:54",
+  "cat": "persecucion",
+  "p": [
+   "S44P02",
+   "S25P02"
+  ],
+  "es": [
+   "Juega a aturdir con tarima: Éxito aplastante te da celeridad y Exultación mejora tu objeto.",
+   "Pierde fuerza si el asesino empieza a respetar las tarimas."
+  ],
+  "en": [
+   "Play for pallet stuns: Smash Hit gives you Haste and Exultation upgrades your item.",
+   "Gets much harder once the killer starts respecting pallets."
+  ]
+ },
+ {
+  "t": "4:18",
+  "cat": "informacion",
+  "p": [
+   "S44P01",
+   "S38P02"
+  ],
+  "es": [
+   "Compañero de escena te muestra el aura del asesino a menudo en persecución.",
+   "Ojos de Belmont alarga esa aura: ves al asesino casi toda la persecución."
+  ],
+  "en": [
+   "Scene Partner reveals the killer's aura often during chase.",
+   "Eyes of Belmont extends it, so you see the killer for most of the chase."
+  ]
+ },
+ {
+  "t": "4:40",
+  "cat": "sabotaje",
+  "p": [
+   "FlipFlop",
+   "S24P03"
+  ],
+  "es": [
+   "Recupérate en el suelo hasta un tercio; Hasta otra pasa la mitad a progreso de forcejeo al ser cargado.",
+   "Con ese progreso, Lucha intensa tira la tarima y aturde al asesino al instante. Mejor con equipo que distraiga."
+  ],
+  "en": [
+   "Recover about a third while slugged; Flip-Flop converts half into wiggle progress when picked up.",
+   "That's enough for Power Struggle to drop a pallet and stun right away. Even better with teammates stalling."
+  ]
+ },
+ {
+  "t": "5:19",
+  "cat": "rescate",
+  "p": [
+   "ForThePeople",
+   "WereGonnaLiveForever"
+  ],
+  "es": [
+   "Por los demás levanta al instante a un compañero delante del asesino.",
+   "Vamos a vivir para siempre le da Resistencia: no cae al primer golpe y alargas la persecución."
+  ],
+  "en": [
+   "For the People instantly heals a teammate right in front of the killer.",
+   "We're Gonna Live Forever gives them Endurance so they don't drop on the next hit."
+  ]
+ },
+ {
+  "t": "6:00",
+  "cat": "diversion",
+  "p": [
+   "HeadOn",
+   "QuickQuiet"
+  ],
+  "es": [
+   "Clásico para trolear: entras al casillero sin ruido y aturdes con De frente.",
+   "En grupo túrnense los casilleros para alargar las persecuciones. Ojo: un asesino listo espera fuera."
+  ],
+  "en": [
+   "The classic troll combo: silent locker entries and Head On stuns.",
+   "With friends, rotate lockers to extend chases. Smart killers will wait you out."
+  ]
+ },
+ {
+  "t": "6:55",
+  "cat": "generadores",
+  "p": [
+   "S33P03",
+   "S42P02"
+  ],
+  "es": [
+   "Hiperconcentración da más pruebas de habilidad según sus fichas; Inspiración bárdica premia cada prueba.",
+   "Con muchas fichas y una buena tirada, reparas un generador en la mitad del tiempo."
+  ],
+  "en": [
+   "Hyperfocus increases skill check frequency with its tokens; Bardic Inspiration rewards each one.",
+   "With high tokens and a good roll, you cut generator time in half."
+  ]
+ },
+ {
+  "t": "7:24",
+  "cat": "generadores",
+  "p": [
+   "S41P01",
+   "Iron_Will"
+  ],
+  "es": [
+   "Invocación: Arañas tejedoras te deja herido el resto de la partida y acelera los generadores.",
+   "Lleva algo que funcione estando herido: Voluntad de hierro (o Resiliencia) para no hacer ruido."
+  ],
+  "en": [
+   "Invocation: Weaving Spiders leaves you injured for the rest of the match while speeding up gens.",
+   "Pair it with an always-injured perk: Iron Will (or Resilience) so you stay quiet."
+  ]
+ },
+ {
+  "t": "7:49",
+  "cat": "sigilo",
+  "p": [
+   "Iron_Will",
+   "Calm_Spirit"
+  ],
+  "es": [
+   "No haces quejidos de dolor ni gritos: niega la mayoría de ventajas de información del asesino.",
+   "Añade Distorsión como tercera ventaja para ser casi invisible."
+  ],
+  "en": [
+   "No grunts of pain and no screams: denies most killer info perks.",
+   "Add Distortion as a third perk to be nearly invisible."
+  ]
+ },
+ {
+  "t": "8:17",
+  "cat": "rescate",
+  "p": [
+   "S48P02",
+   "Empathy"
+  ],
+  "es": [
+   "Como el combo de Empatía, pero la salvada es con Última defensa en una ventana.",
+   "Es de un solo uso: guárdala para un compañero en su último gancho."
+  ],
+  "en": [
+   "Like the Empathy combo, but the save uses Last Stand at a window.",
+   "It's one use only: save it for a teammate on death hook."
+  ]
+ },
+ {
+  "t": "8:53",
+  "cat": "antituneleo",
+  "p": [
+   "S53P02",
+   "WellMakeIt"
+  ],
+  "es": [
+   "Tras purificar o bendecir un tótem, usa Echar una mano al curar al compañero que desenganchas: necesita menos cargas para curarse.",
+   "Con Lo conseguiremos lo curas casi al instante y el asesino no puede tunelearlo."
+  ],
+  "en": [
+   "After cleansing or blessing a totem, use Lend a Hand while healing the teammate you unhooked: they need fewer charges to heal.",
+   "With We'll Make It you reset them almost instantly, so the killer can't tunnel them."
+  ]
+ },
+ {
+  "t": "9:16",
+  "cat": "rescate",
+  "p": [
+   "S39P03",
+   "S27P02"
+  ],
+  "es": [
+   "Estando sano, Ligera de pies quita el sonido de tus pasos: te pegas detrás del asesino.",
+   "Busca el ángulo y salva al compañero del hombro con la Granada aturdidora. Que no te vea."
+  ],
+  "en": [
+   "While healthy, Light-Footed silences your footsteps so you can follow right behind the killer.",
+   "Line up the angle and save from the shoulder with Flashbang. Stay out of sight."
+  ]
+ },
+ {
+  "t": "9:53",
+  "cat": "sigilo",
+  "p": [
+   "Lightweight",
+   "S49P03"
+  ],
+  "es": [
+   "Las dos afectan tus marcas de arañazos: el asesino casi no puede seguirte.",
+   "Toma rutas raras y escóndete tras paredes altas."
+  ],
+  "en": [
+   "Both affect your scratch marks, so the killer struggles to track you.",
+   "Take unusual paths and hide behind tall walls."
+  ]
+ },
+ {
+  "t": "10:10",
+  "cat": "persecucion",
+  "p": [
+   "Lithe",
+   "Dance_with_me"
+  ],
+  "es": [
+   "Al saltar, Agilidad te da celeridad y Baila conmigo borra tus marcas de arañazos.",
+   "Desapareces de la persecución. Encaja en cualquier build que salte tarimas o ventanas."
+  ],
+  "en": [
+   "On a vault, Lithe gives Haste and Dance With Me hides your scratch marks.",
+   "You vanish from chase. Fits any build that vaults pallets or windows."
+  ]
+ },
+ {
+  "t": "10:34",
+  "cat": "sigilo",
+  "p": [
+   "LuckyBreak",
+   "S29P01"
+  ],
+  "es": [
+   "Tras el golpe, Sobreponerse te da mucha velocidad y Golpe de suerte oculta tu sangre.",
+   "Corta la línea de visión para perder al asesino. Ideal en builds de sigilo."
+  ],
+  "en": [
+   "After a hit, Overcome gives a big speed boost and Lucky Break hides your blood.",
+   "Break line of sight to lose the killer. Great in stealth builds."
+  ]
+ },
+ {
+  "t": "10:55",
+  "cat": "antislug",
+  "p": [
+   "S37P02",
+   "WereGonnaLiveForever"
+  ],
+  "es": [
+   "Al levantar a un compañero, los dos ganan Resistencia.",
+   "Sin importar a quién persiga el asesino, ninguno cae al primer golpe."
+  ],
+  "en": [
+   "When you pick up a teammate, you both gain Endurance.",
+   "Whoever the killer goes for, neither of you drops on the first hit."
+  ]
+ },
+ {
+  "t": "11:18",
+  "cat": "sabotaje",
+  "p": [
+   "TheMettleOfMan",
+   "Saboteur"
+  ],
+  "es": [
+   "Recibe golpes protectores: dan forcejeo a tu compañero y cargan El temple del hombre.",
+   "Usa ese golpe extra para llegar a un gancho y sabotearlo."
+  ],
+  "en": [
+   "Take protection hits: they add wiggle progress and charge Mettle of Man.",
+   "Use that extra hit to reach a hook and sabotage it."
+  ]
+ },
+ {
+  "t": "11:48",
+  "cat": "diversion",
+  "p": [
+   "S42P01",
+   "S26P03"
+  ],
+  "es": [
+   "Haz que el asesino golpee tu Espejismo y cégalo con la Mina explosiva cuando patee el generador.",
+   "Divertido en grupo y le quita mucho tiempo."
+  ],
+  "en": [
+   "Bait the killer into hitting your Mirrored Illusion, then blind them with Blast Mine on the gen kick.",
+   "Fun in a group and wastes a lot of their time."
+  ],
+  "nota_es": "En el índice del video sale con Granada aturdidora; en la explicación usa Mina explosiva.",
+  "nota_en": "The video chapter lists Flashbang; the explanation uses Blast Mine."
+ },
+ {
+  "t": "12:14",
+  "cat": "informacion",
+  "p": [
+   "ObjectOfObsession",
+   "S38P02"
+  ],
+  "es": [
+   "En persecución ves al asesino con Compañero de escena; fuera de ella, con Objeto de obsesión.",
+   "Si otro te roba la obsesión se apaga: lleva algo para recuperarla."
+  ],
+  "en": [
+   "In chase you see the killer with Scene Partner; outside chase, with Object of Obsession.",
+   "If someone steals the Obsession it stops working, so bring a way to take it back."
+  ]
+ },
+ {
+  "t": "12:46",
+  "cat": "generadores",
+  "p": [
+   "S49P02",
+   "S33P03"
+  ],
+  "es": [
+   "¡UNO, DOS, TRES, CUATRO! sube la frecuencia de pruebas; llegas rápido a 6 fichas de Hiperconcentración.",
+   "Terminas generadores antes de que acabe la primera persecución. Con Inspiración bárdica, aún más."
+  ],
+  "en": [
+   "ONE-TWO-THREE-FOUR! raises skill check frequency, so Hyperfocus reaches 6 tokens fast.",
+   "Full gens before the first chase ends. Add Bardic Inspiration for even more."
+  ]
+ },
+ {
+  "t": "13:21",
+  "cat": "persecucion",
+  "p": [
+   "S30P01",
+   "S25P02"
+  ],
+  "es": [
+   "Tras aturdir, pierdes tus marcas de arañazos y ganas mucha celeridad.",
+   "Corta la línea de visión y pierdes la persecución enseguida."
+  ],
+  "en": [
+   "After a stun you lose your scratch marks and gain a big burst of Haste.",
+   "Break line of sight and lose the chase fast."
+  ]
+ },
+ {
+  "t": "13:47",
+  "cat": "antislug",
+  "p": [
+   "S38P03",
+   "BuckleUp"
+  ],
+  "es": [
+   "Las dos dan celeridad al levantarte: sales con 50 % de celeridad bastante tiempo.",
+   "Úsalo en un sitio donde el asesino no te recoja antes de recuperarte."
+  ],
+  "en": [
+   "Both give speed when you get up: you leave with 50% Haste for a good while.",
+   "Use Plot Twist where the killer can't pick you up before you recover."
+  ]
+ },
+ {
+  "t": "14:08",
+  "cat": "diversion",
+  "p": [
+   "RedHerring",
+   "Diversion"
+  ],
+  "es": [
+   "Las dos crean ruidos falsos para el asesino.",
+   "Lo vuelves paranoico y lo llevas a un lado del mapa cuando quieras."
+  ],
+  "en": [
+   "Both create fake noise notifications for the killer.",
+   "Makes them paranoid and lets you pull them across the map whenever you want."
+  ]
+ },
+ {
+  "t": "14:45",
+  "cat": "rescate",
+  "p": [
+   "S31P02",
+   "S40P01"
+  ],
+  "es": [
+   "Cada vez que cegas al asesino queda entorpecido y además con Ceguera (sin ver auras).",
+   "Funciona sola toda la partida con una linterna; mejor con complementos de duración."
+  ],
+  "en": [
+   "Every blind leaves the killer Hindered and Blinded (no auras).",
+   "Works passively all match with a flashlight; better with duration add-ons."
+  ]
+ },
+ {
+  "t": "15:18",
+  "cat": "curacion",
+  "p": [
+   "S26P02",
+   "Self_Care"
+  ],
+  "es": [
+   "Resurgimiento te deja al 70 % de curación al desengancharte; Autocuración termina el resto.",
+   "No necesitas botiquín: lleva linterna. También sirve contra el tuneleo."
+  ],
+  "en": [
+   "Resurgence puts your heal at 70% after the unhook; Self-Care finishes it.",
+   "No med-kit needed, so bring a flashlight. Also helps against tunneling."
+  ]
+ },
+ {
+  "t": "15:54",
+  "cat": "antituneleo",
+  "p": [
+   "SecondWind",
+   "Sprint_Burst"
+  ],
+  "es": [
+   "Si te golpean antes de que se active Segundo aliento, cura tu herida profunda y no tu salud.",
+   "Esprint te da la distancia para no recibir ese golpe hasta curarte."
+  ],
+  "en": [
+   "If you get hit before Second Wind triggers, it only heals your mending state.",
+   "Sprint Burst gives you the distance to avoid that hit until you heal."
+  ]
+ },
+ {
+  "t": "16:18",
+  "cat": "curacion",
+  "p": [
+   "Solidarity",
+   "Autodidact"
+  ],
+  "es": [
+   "Solidaridad solo te cura una parte; Autodidacta suma curación con cada prueba acertada.",
+   "Con muchas fichas y una prueba al final, te curas a la vez que tu compañero."
+  ],
+  "en": [
+   "Solidarity only heals you partially; Autodidact adds heal progress on each good skill check.",
+   "With high tokens and a late skill check, you finish your heal at the same time."
+  ]
+ },
+ {
+  "t": "16:49",
+  "cat": "persecucion",
+  "p": [
+   "S37P01",
+   "S52P03"
+  ],
+  "es": [
+   "Solucionador de problemas te muestra el aura del asesino; Cinco pasos por delante te deja moverte antes tras tirar la tarima.",
+   "Ves hacia dónde va y corres al lado contrario. Ideal soltando tarimas antes en zonas de paredes altas."
+  ],
+  "en": [
+   "Troubleshooter shows the killer's aura; Five Moves Ahead lets you move sooner after a pallet drop.",
+   "See where they go and path the other way. Great for pre-dropping on tall-wall tiles."
+  ]
+ },
+ {
+  "t": "17:23",
+  "cat": "final",
+  "p": [
+   "WakeUp",
+   "SoleSurvivor"
+  ],
+  "es": [
+   "Solo quedo yo gana fichas con cada generador o gancho y acelera a tus compañeros al abrir puertas.",
+   "¡Despierta! te acelera a ti: todo el equipo abre las puertas volando."
+  ],
+  "en": [
+   "Sole Survivor gains tokens from gens and hooks and speeds up teammates on the gates.",
+   "Wake Up! speeds you up too: the whole team flies through the exit gates."
+  ]
+ },
+ {
+  "t": "17:53",
+  "cat": "informacion",
+  "p": [
+   "S51P02",
+   "ObjectOfObsession"
+  ],
+  "es": [
+   "Te vemos gana fichas cuando el asesino ve tu aura; Objeto de obsesión se la muestra a menudo.",
+   "Sumas fichas sin parar y todo el equipo ve al asesino gran parte de la partida."
+  ],
+  "en": [
+   "We See You gains tokens when the killer sees your aura; Object of Obsession shows it often.",
+   "You farm tokens endlessly and the whole team sees the killer for much of the match."
+  ]
+ },
+ {
+  "t": "18:28",
+  "cat": "persecucion",
+  "p": [
+   "S53P01",
+   "Lithe"
+  ],
+  "es": [
+   "Aturde con tarima y salta hacia el asesino (dumb tech): Agilidad y Acelerador a fondo te dan tanta distancia que no te alcanza.",
+   "Acelerador a fondo levanta la tarima que saltas (bloqueada 60 s): conservas tarimas fuertes."
+  ],
+  "en": [
+   "Stun, then vault back into the killer (dumb tech): Lithe and Wide Open Throttle give enough distance to dodge the swing.",
+   "Wide Open Throttle resets the pallet you vault (blocked 60s), saving strong pallets."
+  ]
+ }
+]

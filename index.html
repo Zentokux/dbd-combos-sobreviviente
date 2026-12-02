@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DBD · 40 combos de ventajas de Sobreviviente</title>
+<meta name="description" content="Dead by Daylight: 40 combos de 2 ventajas para Sobreviviente, en español e inglés, con iconos y efectos oficiales (parche 10.3.0).">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero-bg" style="background-image:url('img/escenarios/hero.jpg')"></div>
+  <nav class="topbar">
+    <span class="marca">DBD<span>·</span>COMBOS</span>
+    <div class="idioma" role="group" aria-label="Idioma / Language">
+      <button data-lang="es" class="on">ES</button><button data-lang="en">EN</button>
+    </div>
+  </nav>
+  <div class="hero-txt">
+    <p class="kicker" data-i="kicker"></p>
+    <h1 data-i="titulo"></h1>
+    <p class="sub" data-i="sub"></p>
+    <div class="chips-info">
+      <span class="pill" data-i="parche"></span>
+      <a class="pill video" href="https://www.youtube.com/watch?v=kFzz-a0tMss" target="_blank" rel="noopener" data-i="verVideo"></a>
+    </div>
+  </div>
+</header>
+
+<div class="barra" id="barra">
+  <div class="filtros" id="filtros"></div>
+  <input id="buscar" type="search" autocomplete="off">
+</div>
+
+<main id="contenido"></main>
+<p class="vacio" id="vacio" hidden data-i="vacio"></p>
+
+<footer>
+  <p data-i="pie1"></p>
+  <p data-i="pie2"></p>
+</footer>
+
+<div class="ficha" id="ficha" role="tooltip" hidden></div>
+
+<script src="datos.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

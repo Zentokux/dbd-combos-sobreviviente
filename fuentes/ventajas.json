@@ -1,0 +1,877 @@
+{
+ "AnyMeansNecessary": {
+  "en": "Any Means Necessary",
+  "es_juego": "Cueste lo que cueste",
+  "es_wiki": "Cueste lo que Cueste",
+  "owner": "Yui Kimura",
+  "image": "/Game/UI/UMGAssets/Icons/Perks/Sweden/iconPerks_anyMeansNecessary",
+  "icon_url": "https://deadbydaylight.wiki.gg/images/IconPerks_anyMeansNecessary.png?5eb1f2",
+  "icon_size": [
+   256,
+   256
+  ],
+  "file": "anymeansnecessary.png",
+  "desc_en": "While next to a Dropped Pallet, use the Active Ability button 1 for 5/4/3s to reset it.<br><br>You see the Auras of Dropped Pallets.",
+  "desc_es": "Cuando estés cerca de un palé derribado, usa el botón de habilidad activa 1 durante 5/4/3 segundos para reiniciarlo.<br><br>Ves las auras de los palés derribados."
+ },
+ "S39P02": {
+  "en": "Chemical Trap",
+  "es_juego": "Trampa química",
+  "es_wiki": null,
+  "owner": "Ellen Ripley",
+  "image": "/Game/UI/UMGAssets/Icons/Perks/Wormhole/iconPerks_ChemicalTrap",
+  "icon_url": "https://deadbydaylight.wiki.gg/images/IconPerks_chemicalTrap.png?f16588",
+  "file": "s39p02.png",
+  "desc_en": "After repairing 20% of Generators, while next to a Dropped Pallet, use the Active Ability button 2 to trap it for 40/50/60s. All Survivors see that Pallet's Aura for that time.<br><br>When the Killer breaks that Pallet, the trap explodes and they gain 50% <b class=kw>Hindered</b> for 4s.",
+  "desc_es": "Tras reparar un 20 % de los generadores, cuando estés cerca de un palé derribado, usa el botón de habilidad activa 2 para colocar una trampa durante 40/50/60 segundos. Todos los supervivientes verán el aura de ese palé durante ese tiempo.<br><br>Cuando el asesino rompa el palé, la trampa explotará y sufrirá un 50 % de <b class=kw>Entorpecimiento</b> durante 4 segundos."
+ },
+ "S36P01": {
+  "en": "Background Player",
+  "es_juego": "Jugador secundario",
+  "es_wiki": null,
+  "owner": "Renato Lyra",
+  "image": "/Game/UI/UMGAssets/Icons/Perks/Saturn/iconPerks_BackgroundPlayer",
+  "icon_url": "https://deadbydaylight.wiki.gg/images/IconPerks_backgroundPlayer.png?cdf056",
+  "file": "s36p01.png",
+  "desc_en": "Whenever the Killer picks-up another Survivor, for the next 10s, when you start running:<ul><li>Gain 50% <b class=kw>Haste</b> for 5s.</li><li>Gain <b class=kw>Exhausted</b> for 30/25/20s.</li></ul>",
+  "desc_es": "Cuando el asesino recoja a otro superviviente, durante los próximos 10 segundos, al empezar a correr:<ul><li>Obtendrás un 50 % de <b class=kw>Celeridad</b> durante 5 segundos.</li><li>Sufrirás <b class=kw>Agotamiento</b> durante 30/25/20 segundos.</li></ul>"
+ },
+ "Empathy": {
+  "en": "Empathy",
+  "es_juego": "Empatía",
+  "es_wiki": "Empatía",
+  "owner": "Claudette Morel",
+  "image": "/Game/UI/UMGAssets/Icons/Perks/iconPerks_empathy",
+  "icon_url": "https://deadbydaylight.wiki.gg/images/IconPerks_empathy.png?812eb0",
+  "icon_size": [
+   256,
+   256
+  ],
+  "file": "empathy.png",
+  "desc_en": "Within 64/96/128m, you see the Auras of injured Survivors.",
+  "desc_es": "En un radio de 64/96/128 metros, ves las auras de los supervivientes heridos."
+ },
+ "S26P03": {
+  "en": "Blast Mine",
+  "es_juego": "Mina explosiva",
+  "es_wiki": "Mina Explosiva",
+  "owner": "Jill Valentine",
+  "image": "/Game/UI/UMGAssets/Icons/Perks/Eclipse/iconPerks_BlastMine",
+  "icon_url": "https://deadbydaylight.wiki.gg/images/IconPerks_blastMine.png?b1a23e",
+  "file": "s26p03.png",
+  "desc_en": "After repairing 40% of Generators, while next to a Generator, use the Active Ability button 2 to trap it for 100/110/120s. All Survivors see that Generator's Aura for that time.<br><br>When the Killer damages that Generator, the trap explodes, then:<ul><li>They are stunned for 4s.</li><li>Everyone nearby looking at the detonation is blinded.</li></ul>",
+  "desc_es": "Tras reparar un 40 % de los generadores, cuando estés junto a un generador, usa el botón de habilidad activa 2 para colocar una trampa durante 100/110/120 segundos. Todos los supervivientes ven el aura de ese generador durante ese tiempo.<br><br>Cuando el asesino dañe ese generador, la trampa explotará y:<ul><li>El asesino quedará aturdido durante 4 segundos.</li><li>Quienes estén cerca de la detonación sufrirán Ceguera.</li></ul>"
+ },
+ "S32P01": {
+  "en": "Wiretap",
+  "es_juego": "Interceptor",
+  "es_wiki": "Interceptor",
+  "owner": "Ada Wong",
+  "image": "/Game/UI/UMGAssets/Icons/Perks/Orion/iconPerks_Wiretap",
+  "icon_url": "https://deadbydaylight.wiki.gg/images/IconPerks_wiretap.png?a90034",
+  "file": "s32p01.png",
+  "desc_en": "After repairing 40% of Generators, while next to a Generator, use the Active Ability button 2 to trap it for 100/110/120s or until the Killer damages that Generator. All Survivors see that Generator's Aura for that time.<br><br>While the Killer is within 14m of that Generator, all Survivors see the Killer's Aura.",
+  "desc_es": "Tras reparar un 40 % de los generadores, cuando estés junto a un generador, usa el botón de habilidad activa 2 para colocar una trampa durante 100/110/120 segundos o hasta que el asesino dañe ese generador. Todos los supervivientes ven el aura de ese generador durante ese tiempo.<br><br>Mientras el asesino esté en un radio de 14 metros de ese generador, todos los supervivientes verán el aura del asesino."
+ },
+ "S36P02": {
+  "en": "Blood Rush",
+  "es_juego": "Torrente de sangre",
+  "es_wiki": null,
+  "owner": "Renato Lyra",
+  "image": "/Game/UI/UMGAssets/Icons/Perks/Saturn/iconPerks_BloodRush",
+  "icon_url": "https://deadbydaylight.wiki.gg/images/IconPerks_bloodRush.png?195902",
+  "file": "s36p02.png",
+  "desc_en": "Until all Generators are completed, whenever you are unhooked, for the next 40/50/60s, while <b class=kw>Exhausted</b>, use the Active Ability button 1 to lose <b class=kw>Exhausted</b> instantly.<br><br>This is disabled by conspicuous actions.",
+  "desc_es": "Hasta que todos los generadores estén completados, cada vez que te desenganchen, durante los próximos 40/50/60 segundos, mientras sufras <b class=kw>Agotamiento</b>, usa el botón de habilidad activa 1 para perder <b class=kw>Agotamiento</b> al instante.<br><br>Esto se desactiva con acciones llamativas."
+ },
+ "Sprint_Burst": {
+  "en": "Sprint Burst",
+  "es_juego": "Esprint",
+  "es_wiki": "Esprint",
+  "owner": "Meg Thomas",
+  "image": "/Game/UI/UMGAssets/Icons/Perks/iconPerks_sprintBurst",
+  "icon_url": "https://deadbydaylight.wiki.gg/images/IconPerks_sprintBurst.png?7d17fc",
+  "icon_size": [
+   256,
+   256
+  ],
+  "file": "sprint-burst.png",
+  "desc_en": "Whenever you start running:<ul><li>You gain 50% <b class=kw>Haste</b> for 2s.</li><li>You gain <b class=kw>Exhausted</b> for 60/50/40s.</li></ul>",
+  "desc_es": "Cada vez que empieces a correr:<ul><li>Obtendrás un 50 % de <b class=kw>Celeridad</b> durante 2 segundos.</li><li>Sufrirás <b class=kw>Agotamiento</b> durante 60/50/40 segundos.</li></ul>"
+ },
+ "BuckleUp": {
+  "en": "Buckle Up",
+  "es_juego": "Sujétate",
+  "es_wiki": "Sujétate",
+  "owner": "Ashley J. Williams",
+  "image": "/Game/UI/UMGAssets/Icons/Perks/Ash/iconPerks_buckleUp",
+  "icon_url": "https://deadbydaylight.wiki.gg/images/IconPerks_buckleUp.png?5ce8dd",
+  "icon_size": [
+   256,
+   256
+  ],
+  "file": "buckleup.png",
+  "desc_en": "While healing a downed Survivor, you both see the Killer's Aura.<br><br>Whenever you finish healing a downed Survivor or fully recover:<ul><li>The Survivor gains 50% <b class=kw>Haste</b> for 3/4/5s.</li><li>The Survivor leaves no Scratch Marks for 3/4/5s.</li></ul>",
+  "desc_es": "Al curar a un superviviente derribado, los dos veréis el aura del asesino.<br><br>Tras curar a un superviviente derribado o hacer que se recupere por completo:<ul><li>El superviviente obtendrá un 50 % de <b class=kw>Celeridad</b> durante 3/4/5 segundos.</li><li>El superviviente no dejará marcas de arañazos durante 3/4/5 segundos.</li></ul>"
+ },
+ "SelfSufficient": {
+  "en": "Unbreakable",
+  "es_juego": "Inquebrantable",
+  "es_wiki": "Inquebrantable",
+  "owner": "William \"Bill\" Overbeck",
+  "image": "/Game/UI/UMGAssets/Icons/Perks/L4D/iconPerks_unbreakable",
+  "icon_url": "https://deadbydaylight.wiki.gg/images/IconPerks_unbreakable.png?7d2266",
+  "icon_size": [
+   256,
+   256
+  ],
+  "file": "selfsufficient.png",
+  "desc_en": "Once per trial, while downed by the Killer, you can fully recover.<br><br>While downed, you recover 25/30/35% faster.",
+  "desc_es": "Una vez por partida, cuando te derribe el asesino, te podrás recuperar del todo.<br><br>Estando derribado, te recuperarás un 25/30/35 % más rápido."
+ },
+ "S40P01": {
+  "en": "Champion of Light",
+  "es_juego": "Campeón de la luz",
+  "es_wiki": null,
+  "owner": "Alan Wake",
+  "image": "/Game/UI/UMGAssets/Icons/Perks/Zodiac/iconsPerks_ChampionOfLight",
+  "icon_url": "https://deadbydaylight.wiki.gg/images/IconsPerks_ChampionOfLight.png?d3cd3d",
+  "icon_size": [
+   256,
+   256
+  ],
+  "file": "s40p01.png",
+  "desc_en": "While you are using a Flashlight, you gain 50% <b class=kw>Haste</b>.<br><br>Whenever you blind the Killer, they gain 20% <b class=kw>Hindered</b> for 6s. Cooldown: 60/50/40s.",
+  "desc_es": "Mientras uses una linterna, obtendrás un 50 % de <b class=kw>Celeridad</b>.<br><br>Cuando ciegues al asesino, este sufrirá un 20 % de <b class=kw>Entorpecimiento</b> durante 6 segundos. Tiempo de recarga: 60/50/40 segundos."
+ },
+ "Fixated": {
+  "en": "Fixated",
+  "es_juego": "Fijación",
+  "es_wiki": "Fijación",
+  "owner": "Nancy Wheeler",
+  "image": "/Game/UI/UMGAssets/Icons/Perks/Qatar/iconPerks_fixated",
+  "icon_url": "https://deadbydaylight.wiki.gg/images/IconPerks_fixated.png?c64cb2",
+  "icon_size": [
+   256,
+   256
+  ],
+  "file": "fixated.png",
+  "desc_en": "While walking, you gain 10/15/20% <b class=kw>Haste</b>.<br><br>You see your own Scratch Marks.",
+  "desc_es": "Al caminar, tienes un 10/15/20 % de <b class=kw>Celeridad</b>.<br><br>Ves tus propias marcas de arañazos."
+ },
+ "S48P01": {
+  "en": "Conviction",
+  "es_juego": "Convicción",
+  "es_wiki": null,
+  "owner": "Michonne Grimes",
+  "image": "/Game/UI/UMGAssets/Icons/Perks/Lasagna/T_UI_iconPerks_Conviction",
+  "icon_url": "https://deadbydaylight.wiki.gg/images/IconPerks_conviction.png?ad7956",
+  "file": "s48p01.png",
+  "desc_en": "After you finish healing 1 other Survivor, while downed with at least 25% recovery, use the Active Ability button 1 to recover instantly.<br><br>You gain <b class=kw>Broken</b>, then, after 20/25/30s, you are downed instantly.",
+  "desc_es": "Tras terminar de curar a 1 superviviente más, estando derribado con un 25 % de recuperación como mínimo, usa el botón de habilidad activa 1 para recuperarte al instante.<br><br>Sufrirás <b class=kw>Desesperanza</b>, y tras 20/25/30 segundos, serás derribado al instante."
+ },
+ "SoulGuard": {
+  "en": "Soul Guard",
+  "es_juego": "Salvaguarda de alma",
+  "es_wiki": "Salvaguarda de Alma",
+  "owner": "Cheryl Mason",
+  "image": "/Game/UI/UMGAssets/Icons/Perks/Wales/iconPerks_soulGuard",
+  "icon_url": "https://deadbydaylight.wiki.gg/images/IconPerks_soulGuard.png?34dc60",
+  "icon_size": [
+   256,
+   256
+  ],
+  "file": "soulguard.png",
+  "desc_en": "While hexed, you can fully recover.<br><br>Whenever you fully recover, you gain <b class=kw>Endurance</b> for 4/6/8s. Cooldown: 30s.",
+  "desc_es": "Mientras estés maldito, podrás recuperarte por completo.<br><br>Cuando te recuperes del todo, obtendrás <b class=kw>Resistencia</b> durante 4/6/8 segundos. Tiempo de recarga: 30 segundos."
+ },
+ "DeadHard": {
+  "en": "Dead Hard",
+  "es_juego": "Fajador",
+  "es_wiki": "Fajador",
+  "owner": "David King",
+  "image": "/Game/UI/UMGAssets/Icons/Perks/DLC5/iconPerks_DeadHard",
+  "icon_url": "https://deadbydaylight.wiki.gg/images/IconPerks_deadHard.png?48782d",
+  "file": "deadhard.png",
+  "desc_en": "Whenever you are unhooked, while injured and running, use the Active Ability button 1:<ul><li>You gain <b class=kw>Endurance</b> for 0.5s.</li><li>You gain <b class=kw>Exhausted</b> for 60/50/40s.</li></ul>",
+  "desc_es": "Cuando te desenganchen, mientras estés herido y corriendo, usa el botón de habilidad activa 1:<ul><li>Obtendrás <b class=kw>Resistencia</b> durante 0,5 segundos.</li><li>Sufrirás <b class=kw>Agotamiento</b> durante 60/50/40 segundos.</li></ul>"
+ },
+ "S37P02": {
+  "en": "Made for This",
+  "es_juego": "Hecho para esto",
+  "es_wiki": null,
+  "owner": "Gabriel Soma",
+  "image": "/Game/UI/UMGAssets/Icons/Perks/Umbra/IconPerks_madeForThis",
+  "icon_url": "https://deadbydaylight.wiki.gg/images/IconPerks_madeForThis.png?9e3242",
+  "icon_size": [
+   256,
+   256
+  ],
+  "file": "s37p02.png",
+  "desc_en": "While injured, whenever you finish healing another Survivor, you gain <b class=kw>Endurance</b> for 6/8/10s.<br><br>While you are running and have <b class=kw>Deep Wound</b>, you gain 3% <b class=kw>Haste</b>.",
+  "desc_es": "Estando herido, cada vez que termines de curar a otro superviviente, obtendrás <b class=kw>Resistencia</b> durante 6/8/10 segundos.<br><br>Mientras estés corriendo y tengas <b class=kw>Herida profunda</b>, obtendrás un 3 % de <b class=kw>Celeridad</b>."
+ },
+ "DecisiveStrike": {
+  "en": "Decisive Strike",
+  "es_juego": "Golpe decisivo",
+  "es_wiki": "Golpe Decisivo",
+  "owner": "Laurie Strode",
+  "image": "/Game/UI/UMGAssets/Icons/Perks/DLC2/iconPerks_decisiveStrike",
+  "icon_url": "https://deadbydaylight.wiki.gg/images/IconPerks_decisiveStrike.png?55fc96",
+  "icon_size": [
+   256,
+   256
+  ],
+  "file": "decisivestrike.png",
+  "desc_en": "Until all Generators are completed, whenever you are unhooked, for the next 40/50/60s: when the Killer picks you up, once per trial, hit a Special Skill check:<ul><li>Stun the Killer for 4s.</li><li>Become the Obsession.</li></ul><br><br>This is disabled by conspicuous actions. At the start of the trial, you are more likely to be the Obsession.",
+  "desc_es": "Hasta que se completen todos los generadores, cuando te desenganchen, durante los próximos 40/50/60 segundos, cuando el asesino te recoja, una vez por partida, supera una prueba de habilidad especial para:<ul><li>Aturdir al asesino durante 4 segundos.</li><li>Convertirte en la obsesión.</li></ul><br><br>Esto se desactiva con acciones llamativas. Cuando comienza la partida, es más probable que seas la obsesión."
+ },
+ "S38P03": {
+  "en": "Plot Twist",
+  "es_juego": "Giro argumental",
+  "es_wiki": null,
+  "owner": "Nicolas Cage",
+  "image": "/Game/UI/UMGAssets/Icons/Perks/Venus/iconPerks_PlotTwist",
+  "icon_url": "https://deadbydaylight.wiki.gg/images/IconPerks_plotTwist.png?a106be",
+  "file": "s38p03.png",
+  "desc_en": "While injured, crouched and idle, use the Active Ability button 2 to be downed silently.<br><br>While downed this way, once per trial:<ul><li>You make no Grunts of Pain.</li><li>You leave no Pools of Blood.</li><li>You recover 25% faster.</li><li>You can fully recover.</li></ul><br><br>Whenever you recover this way:<ul><li>You gain 50% <b class=kw>Haste</b> for 2/3/4s.</li><li>You are healed instantly.</li></ul><br><br>When all Generators are completed, you can use this ability once again.",
+  "desc_es": "Estando herido, de cuclillas e inactivo, usa el botón de habilidad activa 2 para caer derribado en silencio.<br><br>Estando derribado de esta forma, una vez por partida:<ul><li>No emitirás gruñidos de dolor.</li><li>Te recuperas un 25 % más rápido.</li><li>Podrás recuperarte por completo.</li></ul><br><br>No dejarás charcos de sangre.<li>Cuando te recuperes de este modo:<ul><li>Obtendrás un 50 % de <b class=kw>Celeridad</b> durante 2/3/4 segundos.</li><li>Te curarás al instante.</li></ul></li><br><br>Cuando se completen todos los generadores, podrás volver a usar esta habilidad."
+ },
+ "S30P02": {
+  "en": "Empathic Connection",
+  "es_juego": "Conexión empática",
+  "es_wiki": "Conexión Empática",
+  "owner": "Yoichi Asakawa",
+  "image": "/Game/UI/UMGAssets/Icons/Perks/Kepler/iconPerks_empathicConnection",
+  "icon_url": "https://deadbydaylight.wiki.gg/images/IconPerks_empathicConnection.png?728368",
+  "icon_size": [
+   256,
+   256
+  ],
+  "file": "s30p02.png",
+  "desc_en": "You heal other Survivors 30/35/40% faster.<br><br>Injured Survivors see your Aura.",
+  "desc_es": "Curas a otros supervivientes un 30/35/40 % más rápido.<br><br>Los supervivientes heridos ven tu aura."
+ },
+ "Solidarity": {
+  "en": "Solidarity",
+  "es_juego": "Solidaridad",
+  "es_wiki": "Solidaridad",
+  "owner": "Jane Romero",
+  "image": "/Game/UI/UMGAssets/Icons/Perks/Mali/iconPerks_solidarity",
+  "icon_url": "https://deadbydaylight.wiki.gg/images/IconPerks_solidarity.png?ff4662",
+  "icon_size": [
+   256,
+   256
+  ],
+  "file": "solidarity.png",
+  "desc_en": "While injured and healing another Survivor, you also gain healing progress at 65/70/75% speed.",
+  "desc_es": "Estando herido y curando a otro superviviente, también obtendrás un progreso de curación con un 65/70/75 % de velocidad."
+ },
+ "S44P02": {
+  "en": "Exultation",
+  "es_juego": "Exultación",
+  "es_wiki": null,
+  "owner": "Trevor Belmont",
+  "image": "/Game/UI/UMGAssets/Icons/Perks/Eclair/iconPerks_Exultation",
+  "icon_url": "https://deadbydaylight.wiki.gg/images/IconPerks_Exultation.png?62d4c5",
+  "icon_size": [
+   256,
+   256
+  ],
+  "file": "s44p02.png",
+  "desc_en": "Whenever you Pallet-stun the Killer:<ul><li>Your item rarity is upgraded to the next tier, if possible.</li><li>If the item was upgraded, it recharges 75% Charges.</li></ul><br><br>Cooldown: 30/25/20s.",
+  "desc_es": "Cada vez que aturdas con un palé al asesino:<ul><li>La rareza de tu objeto aumentará al próximo nivel si es posible.</li><li>Si el objeto mejora, se recargará un 75 % de cargas.</li></ul><br><br>Tiempo de recarga: 30/25/20 segundos."
+ },
+ "S25P02": {
+  "en": "Smash Hit",
+  "es_juego": "Éxito aplastante",
+  "es_wiki": "Éxito Aplastante",
+  "owner": "Lee Yun-jin",
+  "image": "/Game/UI/UMGAssets/Icons/Perks/Comet/iconPerks_SmashHit",
+  "icon_url": "https://deadbydaylight.wiki.gg/images/IconPerks_smashHit.png?27f3e6",
+  "file": "s25p02.png",
+  "desc_en": "Whenever you Pallet-stun the Killer:<ul><li>You gain 50% <b class=kw>Haste</b> for 4s.</li><li>You gain <b class=kw>Exhausted</b> for 30/25/20s.</li></ul>",
+  "desc_es": "Cada vez que aturdas con un palé al asesino:<ul><li>Obtendrás un 50 % de <b class=kw>Celeridad</b> durante 4 segundos.</li><li>Sufrirás <b class=kw>Agotamiento</b> durante 30/25/20 segundos.</li></ul>"
+ },
+ "S44P01": {
+  "en": "Eyes of Belmont",
+  "es_juego": "Ojos de Belmont",
+  "es_wiki": null,
+  "owner": "Trevor Belmont",
+  "image": "/Game/UI/UMGAssets/Icons/Perks/Eclair/iconPerks_EyesOfBelmont",
+  "icon_url": "https://deadbydaylight.wiki.gg/images/IconPerks_EyesOfBelmont.png?f94e2b",
+  "icon_size": [
+   256,
+   256
+  ],
+  "file": "s44p01.png",
+  "desc_en": "Whenever a Generator is completed, you see the Killer's Aura for 1/2/3s.<br><br>Whenever you see the Killer's Aura for a duration, it is 2s longer.",
+  "desc_es": "Cuando se complete un generador, verás el aura del asesino durante 1/2/3 segundos.<br><br>Cada vez que veas el aura del asesino, la verás durante 2 segundos más."
+ },
+ "S38P02": {
+  "en": "Scene Partner",
+  "es_juego": "Compañero de escena",
+  "es_wiki": null,
+  "owner": "Nicolas Cage",
+  "image": "/Game/UI/UMGAssets/Icons/Perks/Venus/iconPerks_ScenePartner",
+  "icon_url": "https://deadbydaylight.wiki.gg/images/IconPerks_scenePartner.png?8a80ad",
+  "file": "s38p02.png",
+  "desc_en": "While you are within the Killer's Terror Radius, whenever you look at them:<ul><li>Scream, then see the Killer's Aura for 4/5/6s.</li><li>There is a 50% chance you will scream again. If you do, you see the Killer's Aura for 2s more.</li></ul><br><br>Cooldown: 40s.",
+  "desc_es": "Mientras estés dentro del radio de terror del asesino, cada vez que lo mires:<ul><li>Gritarás, y después verás el aura del asesino durante 4/5/6 segundos.</li><li>Hay un 50 % de probabilidades de que vuelvas a gritar. Si lo haces, verás el aura del asesino durante 2 segundos más.</li></ul><br><br>Tiempo de recarga: 40 segundos."
+ },
+ "FlipFlop": {
+  "en": "Flip-Flop",
+  "es_juego": "Hasta otra",
+  "es_wiki": "Hasta Otra",
+  "owner": "Ashley J. Williams",
+  "image": "/Game/UI/UMGAssets/Icons/Perks/Ash/iconPerks_flipFlop",
+  "icon_url": "https://deadbydaylight.wiki.gg/images/IconPerks_flip-Flop.png?a27724",
+  "file": "flipflop.png",
+  "desc_en": "While downed, whenever the Killer picks you up, 50% of your recovery progress is added to your wiggle progress, up to 40/45/50%.",
+  "desc_es": "Estando derribado, cuando el asesino te recoja, un 50 % de tu progreso de recuperación se añadirá a tu progreso de forcejeo, hasta un 40/45/50 %."
+ },
+ "S24P03": {
+  "en": "Power Struggle",
+  "es_juego": "Lucha intensa",
+  "es_wiki": "Lucha Intensa",
+  "owner": "Élodie Rakoto",
+  "image": "/Game/UI/UMGAssets/Icons/Perks/Aurora/iconPerks_powerStruggle",
+  "icon_url": "https://deadbydaylight.wiki.gg/images/IconPerks_powerStruggle.png?e01602",
+  "icon_size": [
+   256,
+   256
+  ],
+  "file": "s24p03.png",
+  "desc_en": "While carried by the Killer, while you have at least 25/20/15% wiggle and next to an Upright Pallet, you can drop it to stun the Killer.<br><br>While downed, you see the Auras of Upright Pallets.",
+  "desc_es": "Mientras te cargue el asesino, cuando tengas al menos un 25/20/15 % de forcejeo y estés junto a un palé en vertical, puedes derribarlo y aturdir al asesino.<br><br>Estando derribado, verás las auras de los palés en vertical."
+ },
+ "ForThePeople": {
+  "en": "For the People",
+  "es_juego": "Por los demás",
+  "es_wiki": "Por los Demás",
+  "owner": "Zarina Kassir",
+  "image": "/Game/UI/UMGAssets/Icons/Perks/Ukraine/iconPerks_forThePeople",
+  "icon_url": "https://deadbydaylight.wiki.gg/images/IconPerks_forThePeople.png?dc6134",
+  "icon_size": [
+   256,
+   256
+  ],
+  "file": "forthepeople.png",
+  "desc_en": "While healthy and healing another Survivor without a Med-Kit, use the Active Ability button 1 to heal them instantly:<ul><li>You take damage.</li><li>You gain <b class=kw>Broken</b> for 80/70/60s.</li><li>You become the Obsession.</li></ul><br><br>When the trial starts, you are less likely to be the Obsession.",
+  "desc_es": "Mientras estés ileso y curando a otro superviviente sin un botiquín, usa el botón de habilidad activa 1 para curarlo al instante:<ul><li>Sufrirás daño.</li><li>Sufrirás <b class=kw>Desesperanza</b> durante 80/70/60 segundos.</li><li>Te conviertes en la obsesión.</li></ul><br><br>Cuando comienza la partida, es menos probable que seas la obsesión."
+ },
+ "WereGonnaLiveForever": {
+  "en": "We're Gonna Live Forever",
+  "es_juego": "Vamos a vivir para siempre",
+  "es_wiki": "Vamos a Vivir para Siempre",
+  "owner": "David King",
+  "image": "/Game/UI/UMGAssets/Icons/Perks/DLC5/iconPerks_WereGonnaLiveForever",
+  "icon_url": "https://deadbydaylight.wiki.gg/images/IconPerks_wereGonnaLiveForever.png?12c8c5",
+  "file": "weregonnaliveforever.png",
+  "desc_en": "You heal downed Survivors 100% faster.<br><br>Whenever you finish healing a downed Survivor, they gain <b class=kw>Endurance</b> for 6/8/10s. Cooldown: 30s.",
+  "desc_es": "Curas a los supervivientes derribados un 100 % más rápido.<br><br>Cuando termines de curar a un superviviente derribado, este obtendrá <b class=kw>Resistencia</b> durante 6/8/10 segundos. Tiempo de recarga: 30 segundos."
+ },
+ "HeadOn": {
+  "en": "Head On",
+  "es_juego": "De frente",
+  "es_wiki": "De Frente",
+  "owner": "Jane Romero",
+  "image": "/Game/UI/UMGAssets/Icons/Perks/Mali/iconPerks_headOn",
+  "icon_url": "https://deadbydaylight.wiki.gg/images/IconPerks_headOn.png?29e687",
+  "icon_size": [
+   256,
+   256
+  ],
+  "file": "headon.png",
+  "desc_en": "After hiding in a Locker for 3s, fast-exit to stun the Killer for 3s if they are within 2.5m, then gain <b class=kw>Exhausted</b> for 60/50/40s.",
+  "desc_es": "Tras esconderte en una taquilla durante 3 segundos, sal rápidamente para aturdir al asesino durante 3 segundos si está en un radio de 2,5 metros. A continuación, sufrirás <b class=kw>Agotamiento</b> durante 60/50/40 segundos."
+ },
+ "QuickQuiet": {
+  "en": "Quick & Quiet",
+  "es_juego": "Velocidad silenciosa",
+  "es_wiki": "Velocidad Silenciosa",
+  "owner": "Meg Thomas",
+  "image": "/Game/UI/UMGAssets/Icons/Perks/iconPerks_quickAndQuiet",
+  "icon_url": "https://deadbydaylight.wiki.gg/images/IconPerks_quickAndQuiet.png?8488b6",
+  "icon_size": [
+   256,
+   256
+  ],
+  "file": "quickquiet.png",
+  "desc_en": "You hide in Lockers and vault silently. The Killer is not alerted. Cooldown: 25/20/15s.",
+  "desc_es": "Te escondes en taquillas y saltas sin hacer ruido. El asesino no recibirá una alerta. Tiempo de recarga:25/20/15 segundos."
+ },
+ "S33P03": {
+  "en": "Hyperfocus",
+  "es_juego": "Hiperconcentración",
+  "es_wiki": "Hiperconcentración",
+  "owner": "Rebecca Chambers",
+  "image": "/Game/UI/UMGAssets/Icons/Perks/Orion/iconPerks_Hyperfocus",
+  "icon_url": "https://deadbydaylight.wiki.gg/images/IconPerks_hyperfocus.png?5e7d38",
+  "file": "s33p03.png",
+  "desc_en": "Whenever you hit a great basic Skill Check, you earn 1 Token, up to 6.<br><br>For each Token, basic Skill Checks:<ul><li>Appear 4% more often.</li><li>Spin 4% faster.</li><li>Whenever you hit a great, give 10/20/30% more progress.</li></ul><br><br>Whenever you miss a basic Skill Check, hit a good Skill Check, or stop healing or repairing, lose all Tokens.",
+  "desc_es": "Cada vez que logres una prueba de habilidad básica excelente, obtienes 1 distintivo, hasta un máximo de 6.<br><br>Por cada distintivo, las pruebas de habilidad básicas:<ul><li>Aparecerán un 4 % más a menudo.</li><li>Se moverán un 4 % más rápido.</li><li>Cada vez que logres una prueba de habilidad excelente, obtendrás un 10/20/30 % más de progreso.</li></ul><br><br>Cada vez que falles una prueba de habilidad básica, logres una prueba de habilidad superada o dejes de curar o reparar, perderás todos los distintivos."
+ },
+ "S42P02": {
+  "en": "Bardic Inspiration",
+  "es_juego": "Inspiración bárdica",
+  "es_wiki": null,
+  "owner": "Aestri Yazar",
+  "image": "/Game/UI/UMGAssets/Icons/Perks/Churros/iconPerks_BardicInspiration",
+  "icon_url": "https://deadbydaylight.wiki.gg/images/IconPerks_bardicInspiration.png?bae2a8",
+  "file": "s42p02.png",
+  "desc_en": "While idle, use the Active Ability button 1 to perform, empowering all Survivors within 16m for up to 15s. While you are performing, other Survivors will see your Aura. Roll a d20:<ul><li><b>1</b> | You scream, but nothing happens.</li><li><b>2-10</b> | Basic Skill Checks give +1% progress.</li><li><b>11-19</b> | Basic Skill Checks give +2% progress.</li><li><b>20</b> | Basic Skill Checks give +3% progress.</li></ul><br><br>If you complete the performance, this effect ends after 90s. Cooldown: 110/100/90s.",
+  "desc_es": "Mientras estés inactivo, usa el botón de habilidad activa 1 para actuar, lo que potenciará a todos los supervivientes en un radio de 16 metros durante un máximo de 15 segundos. Mientras estés actuando, otros supervivientes verán tu aura. Tira un dado de 20:<ul><li><b>1</b> | Gritarás, pero no sucederá nada.</li><li><b>2-10</b> | Las pruebas de habilidad básicas otorgarán un 1 % más de progreso.</li><li><b>11-19</b> | Las pruebas de habilidad básicas otorgarán un 2 % más de progreso.</li><li><b>20</b> | Las pruebas de habilidad básicas otorgarán un 3 % más de progreso.</li></ul><br><br>Si completas la actuación, este efecto terminará 90 segundos después. Tiempo de recarga: 110/100/90 segundos."
+ },
+ "S41P01": {
+  "en": "Invocation: Weaving Spiders",
+  "es_juego": "Invocación: Arañas tejedoras",
+  "es_wiki": null,
+  "owner": "Sable Ward",
+  "image": "/Game/UI/UMGAssets/Icons/Perks/Applepie/iconsPerks_InvocationWeavingSpiders",
+  "icon_url": "https://deadbydaylight.wiki.gg/images/IconPerks_invocationWeavingSpiders.png?fc3a63",
+  "file": "s41p01.png",
+  "desc_en": "While in the Basement next to the circle, use the Active Ability button 1 to invoke. While invoking, other Survivors see your Aura and can join your Invocation.<br><br>When the Invocation is completed:<ul><li>All Generators gain 8/9/10 permanent charges.</li><li>You become injured.</li><li>You gain <b class=kw>Broken</b>.</li></ul><br><br>Each Invocation can only be completed once per trial.",
+  "desc_es": "Estando en el sótano junto al círculo, usa el botón de habilidad activa 1 para invocar. Al hacerlo, otros supervivientes verán tu aura y podrán unirse a tu invocación.<br><br>Cuando la invocación se complete:<ul><li>Todos los generadores obtendrán 8/9/10 cargas permanentes.</li><li>Quedarás herido.</li><li>Sufrirás <b class=kw>Desesperanza</b>.</li></ul><br><br>Cada invocación solo se puede completar una vez por partida."
+ },
+ "Iron_Will": {
+  "en": "Iron Will",
+  "es_juego": "Voluntad de hierro",
+  "es_wiki": "Voluntad de Hierro",
+  "owner": "Jake Park",
+  "image": "/Game/UI/UMGAssets/Icons/Perks/iconPerks_ironWill",
+  "icon_url": "https://deadbydaylight.wiki.gg/images/IconPerks_ironWill.png?65bc91",
+  "icon_size": [
+   256,
+   256
+  ],
+  "file": "iron-will.png",
+  "desc_en": "While injured and not <b class=kw>Exhausted</b>, your Grunts of Pain are 80/90/100% quieter.",
+  "desc_es": "Estando herido y sin sufrir <b class=kw>Agotamiento</b>, tus gruñidos de dolor serán un 80/90/100 % más silenciosos."
+ },
+ "Calm_Spirit": {
+  "en": "Calm Spirit",
+  "es_juego": "Espíritu calmado",
+  "es_wiki": "Espíritu Calmado",
+  "owner": "Jake Park",
+  "image": "/Game/UI/UMGAssets/Icons/Perks/iconPerks_calmSpirit",
+  "icon_url": "https://deadbydaylight.wiki.gg/images/IconPerks_calmSpirit.png?7db2d2",
+  "icon_size": [
+   256,
+   256
+  ],
+  "file": "calm-spirit.png",
+  "desc_en": "You do not scare Crows or scream.<br><br>You bless and cleanse Totems, and unlock Chests silently, and 23/24/25% faster.",
+  "desc_es": "No asustas a los cuervos ni gritas.<br><br>Desbloqueas cofres y bendices y purificas tótems sin hacer ruido un 23/24/25 % más rápido."
+ },
+ "S48P02": {
+  "en": "Last Stand",
+  "es_juego": "Última defensa",
+  "es_wiki": null,
+  "owner": "Michonne Grimes",
+  "image": "/Game/UI/UMGAssets/Icons/Perks/Lasagna/T_UI_iconPerks_LastStand",
+  "icon_url": "https://deadbydaylight.wiki.gg/images/IconPerks_lastStand.png?cb8a9f",
+  "file": "s48p02.png",
+  "desc_en": "After hiding for 120/105/90s within the Killer's Terror Radius, when you fast-vault, once per trial, stun the Killer for 3s if they are within 2.5m.",
+  "desc_es": "Tras esconderte durante 120/105/90 segundos dentro del radio de terror del asesino, cuando realices un salto rápido, una vez por partida, aturdirás al asesino durante 3 segundos si está en un radio de 2,5 metros de ti."
+ },
+ "S53P02": {
+  "en": "Lend a Hand",
+  "es_juego": "Echar una mano",
+  "es_wiki": null,
+  "owner": "Shane Wiigwaas",
+  "image": "/Game/UI/UMGAssets/Icons/Perks/Sushi/T_UI_iconsPerks_LendaHand",
+  "icon_url": "https://deadbydaylight.wiki.gg/images/T_UI_iconsPerks_LendaHand.png?ebfa9c",
+  "icon_size": [
+   256,
+   256
+  ],
+  "file": "s53p02.png",
+  "desc_en": "Whenever you bless or cleanse 1 Totem, while healing another Survivor and only once per Survivor, use the Active Ability button 2 to give them 2/3/4 permanent healing charges.",
+  "desc_es": "Cada vez que bendigas o purifiques 1 tótem, mientras estés curando a otro superviviente y solo una vez por superviviente, usa el botón de habilidad activa 2 para darle 2/3/4 cargas de curación permanentes."
+ },
+ "WellMakeIt": {
+  "en": "We'll make it",
+  "es_juego": "Lo conseguiremos",
+  "es_wiki": "Lo Conseguiremos",
+  "owner": "General",
+  "image": "/Game/UI/UMGAssets/Icons/Perks/iconPerks_wellMakeIt",
+  "icon_url": "https://deadbydaylight.wiki.gg/images/IconPerks_wellMakeIt.png?b127b4",
+  "icon_size": [
+   256,
+   256
+  ],
+  "file": "wellmakeit.png",
+  "desc_en": "Whenever you unhook a Survivor, for 70/80/90s, you heal other Survivors 100% faster.",
+  "desc_es": "Cada vez que desenganches a un superviviente, durante 70/80/90 segundos, curarás a otros supervivientes un 100 % más rápido."
+ },
+ "S39P03": {
+  "en": "Light-footed",
+  "es_juego": "Ligera de pies",
+  "es_wiki": null,
+  "owner": "Ellen Ripley",
+  "image": "/Game/UI/UMGAssets/Icons/Perks/Wormhole/iconPerks_LightFooted",
+  "icon_url": "https://deadbydaylight.wiki.gg/images/IconPerks_light-Footed.png",
+  "file": "s39p03.png",
+  "desc_en": "While healthy and running, your footsteps are silent to the Killer.<br><br>Whenever you do a fast-action, cooldown: 14/12/10s.",
+  "desc_es": "Cuando estés ileso y corriendo, el asesino no oirá tus pisadas al correr.<br><br>Cada vez que realices una acción rápida, el tiempo de recarga será de 14/12/10 segundos."
+ },
+ "S27P02": {
+  "en": "Flashbang",
+  "es_juego": "Granada aturdidora",
+  "es_wiki": "Granada Aturdidora",
+  "owner": "Leon S. Kennedy",
+  "image": "/Game/UI/UMGAssets/Icons/Perks/Eclipse/iconPerks_Flashbang",
+  "icon_url": "https://deadbydaylight.wiki.gg/images/IconPerks_flashbang.png?dd91f3",
+  "file": "s27p02.png",
+  "desc_en": "After repairing 50/45/40% of Generators, while hiding in a Locker, use the Active Ability button 1 to craft a Flashbang.<br><br>When you use the Flashbang:<ul><li>Everyone nearby looking at the detonation is blinded.</li><li>The Killer is alerted.</li></ul>",
+  "desc_es": "Tras reparar un 50/45/40 % de los generadores, mientras te escondas en una taquilla, usa el botón de habilidad activa 1 para fabricar una granada aturdidora.<br><br>Al utilizar la granada aturdidora:<ul><li>Quienes estén cerca de la detonación sufrirán Ceguera.</li><li>El asesino recibirá una alerta.</li></ul>"
+ },
+ "Lightweight": {
+  "en": "Lightweight",
+  "es_juego": "De pies ligeros",
+  "es_wiki": "De Pies Ligeros",
+  "owner": "General",
+  "image": "/Game/UI/UMGAssets/Icons/Perks/iconPerks_lightweight",
+  "icon_url": "https://deadbydaylight.wiki.gg/images/IconPerks_lightweight.png?98fd2f",
+  "icon_size": [
+   256,
+   256
+  ],
+  "file": "lightweight.png",
+  "desc_en": "Your Scratch Marks disappear 3/4/5s faster and appear more spread out.",
+  "desc_es": "Tus marcas de arañazos desaparecen 3/4/5 segundos más rápido y aparecen más dispersas."
+ },
+ "S49P03": {
+  "en": "Ghost Notes",
+  "es_juego": "Notas fantasmales",
+  "es_wiki": null,
+  "owner": "Vee Boonyasak",
+  "image": "/Game/UI/UMGAssets/Icons/Perks/Maple/T_UI_iconPerks_GhostNotes",
+  "icon_url": "https://deadbydaylight.wiki.gg/images/IconPerks_GhostNotes.png?92b28f",
+  "file": "s49p03.png",
+  "desc_en": "While you have <b class=kw>Exhausted</b>, your Scratch Marks disappear 50% faster.<br><br>You lose <b class=kw>Exhausted</b> 5/7.5/10% faster.",
+  "desc_es": "Mientras sufras <b class=kw>Agotamiento</b>, tus marcas de arañazos desaparecerán un 50 % más rápido.<br><br>Perderás <b class=kw>Agotamiento</b> un 5/7,5/10 % más rápido."
+ },
+ "Lithe": {
+  "en": "Lithe",
+  "es_juego": "Agilidad",
+  "es_wiki": "Agilidad",
+  "owner": "Feng Min",
+  "image": "/Game/UI/UMGAssets/Icons/Perks/DLC4/iconPerks_lithe",
+  "icon_url": "https://deadbydaylight.wiki.gg/images/IconPerks_lithe.png?74ca81",
+  "icon_size": [
+   256,
+   256
+  ],
+  "file": "lithe.png",
+  "desc_en": "Whenever you medium or fast-vault:<ul><li>You gain 50% <b class=kw>Haste</b> for 3s.</li><li>You gain <b class=kw>Exhausted</b> for 60/50/40s.</li></ul>",
+  "desc_es": "Cada vez que realices un salto mediano o rápido:<ul><li>Obtendrás un 50 % de <b class=kw>Celeridad</b> durante 3 segundos.</li><li>Sufrirás <b class=kw>Agotamiento</b> durante 60/50/40 segundos.</li></ul>"
+ },
+ "Dance_with_me": {
+  "en": "Dance With Me",
+  "es_juego": "Baila conmigo",
+  "es_wiki": "Baila Conmigo",
+  "owner": "Kate Denson",
+  "image": "/Game/UI/UMGAssets/Icons/Perks/Kate/iconPerks_danceWithMe",
+  "icon_url": "https://deadbydaylight.wiki.gg/images/IconPerks_danceWithMe.png?eacd41",
+  "icon_size": [
+   256,
+   256
+  ],
+  "file": "dance-with-me.png",
+  "desc_en": "Whenever you fast-exit a Locker, medium-vault, or fast-vault, you leave no Scratch Marks for 5s. Cooldown: 25/20/15s.",
+  "desc_es": "Cuando salgas rápidamente de una taquilla o realices un salto mediano o rápido, no dejarás marcas de arañazos durante 5 segundos. Tiempo de recarga: 25/20/15 segundos."
+ },
+ "LuckyBreak": {
+  "en": "Lucky Break",
+  "es_juego": "Golpe de suerte",
+  "es_wiki": "Golpe de Suerte",
+  "owner": "Yui Kimura",
+  "image": "/Game/UI/UMGAssets/Icons/Perks/Sweden/iconPerks_luckyBreak",
+  "icon_url": "https://deadbydaylight.wiki.gg/images/IconPerks_luckyBreak.png?69ab01",
+  "icon_size": [
+   256,
+   256
+  ],
+  "file": "luckybreak.png",
+  "desc_en": "While injured, for up to 40/50/60s:<ul><li>You leave no Pools of Blood.</li><li>You leave no Scratch Marks.</li></ul><br><br>For each second spent healing another Survivor, recharge the duration by 1s.",
+  "desc_es": "Estando herido, durante un máximo de 40/50/60 segundos:<ul><li>No dejarás charcos de sangre.</li><li>No dejarás marcas de arañazos.</li></ul><br><br>Por cada segundo que pases curando a otro superviviente, la duración se recargará en 1 segundos."
+ },
+ "S29P01": {
+  "en": "Overcome",
+  "es_juego": "Sobreponerse",
+  "es_wiki": "Sobreponerse",
+  "owner": "Jonah Vasquez",
+  "image": "/Game/UI/UMGAssets/Icons/Perks/Ion/T_iconPerks_Overcome",
+  "icon_url": "https://deadbydaylight.wiki.gg/images/IconPerks_overcome.png?ce6f96",
+  "file": "s29p01.png",
+  "desc_en": "Whenever you take damage:<ul><li>You retain your speed boost for 2s longer.</li><li>You gain <b class=kw>Exhausted</b> for 60/50/40s.</li></ul>",
+  "desc_es": "Cuando sufras daño:<ul><li>Mantendrás tu aumento de velocidad durante 2 segundos más.</li><li>Sufrirás <b class=kw>Agotamiento</b> durante 60/50/40 segundos.</li></ul>"
+ },
+ "TheMettleOfMan": {
+  "en": "Mettle of Man",
+  "es_juego": "El temple del hombre",
+  "es_wiki": "El Temple del Hombre",
+  "owner": "Ashley J. Williams",
+  "image": "/Game/UI/UMGAssets/Icons/Perks/Ash/iconPerks_mettleOfMan",
+  "icon_url": "https://deadbydaylight.wiki.gg/images/IconPerks_mettleOfMan.png?deba27",
+  "icon_size": [
+   256,
+   256
+  ],
+  "file": "themettleofman.png",
+  "desc_en": "After taking 3 protection hits, while injured and until you go down, the next time you would be downed by the Killer, take no damage instead.<br><br>When you become healthy, while you are at least 12/14/16m from the Killer, they see your Aura.<br><br>When the trial starts, you are more likely to be the Obsession.",
+  "desc_es": "Tras recibir 3 golpes por protección, estando herido y hasta que te derriben, la próxima vez que el asesino debería derribarte, no sufrirás daño.<br><br>Cuando quedes ileso, mientras estés al menos a 12/14/16 metros de distancia del asesino, este verá tu aura.<br><br>Cuando comienza la partida, es más probable que seas la obsesión."
+ },
+ "Saboteur": {
+  "en": "Saboteur",
+  "es_juego": "Sabotear",
+  "es_wiki": "Sabotear",
+  "owner": "Jake Park",
+  "image": "/Game/UI/UMGAssets/Icons/Perks/iconPerks_saboteur",
+  "icon_url": "https://deadbydaylight.wiki.gg/images/IconPerks_saboteur.png?9f0313",
+  "icon_size": [
+   256,
+   256
+  ],
+  "file": "saboteur.png",
+  "desc_en": "Within 56m of where another Survivor was picked-up by the Killer and is being carried, you see the Auras of Hooks and Scourge Hooks.<br><br>You can sabotage Hooks. Cooldown: 70/65/60s.",
+  "desc_es": "En un radio de 56 metros de donde el asesino haya recogido a otro superviviente y esté cargando con él, verás las auras de los ganchos y los ganchos flagelantes.<br><br>Podrás sabotear ganchos. Tiempo de recarga: 70/65/60 segundos."
+ },
+ "S42P01": {
+  "en": "Mirrored Illusion",
+  "es_juego": "Espejismo",
+  "es_wiki": null,
+  "owner": "Aestri Yazar",
+  "image": "/Game/UI/UMGAssets/Icons/Perks/Churros/iconPerks_MirroredIllusion",
+  "icon_url": "https://deadbydaylight.wiki.gg/images/IconPerks_mirroredIllusion.png?7792d0",
+  "file": "s42p01.png",
+  "desc_en": "After repairing 20% of Generators, while next to a Chest, Exit Gate Switch, Generator, or Totem, use the Active Ability button 2 to create a static illusion for 40/50/60s.",
+  "desc_es": "Tras reparar un 20 % de los generadores, cuando estés junto a un cofre, interruptor de puerta de salida, generador o tótem, usa el botón de habilidad activa 2 para crear un espejismo estático durante 40/50/60 segundos."
+ },
+ "ObjectOfObsession": {
+  "en": "Object of Obsession",
+  "es_juego": "Objeto de obsesión",
+  "es_wiki": "Objeto de Obsesión",
+  "owner": "Laurie Strode",
+  "image": "/Game/UI/UMGAssets/Icons/Perks/DLC2/iconPerks_objectOfObsession",
+  "icon_url": "https://deadbydaylight.wiki.gg/images/IconPerks_objectOfObsession.png?3b2c26",
+  "icon_size": [
+   256,
+   256
+  ],
+  "file": "objectofobsession.png",
+  "desc_en": "While you are the Obsession, every 30s, the Killer sees your Aura for 4s.<br><br>While the Killer sees your Aura:<ul><li>You see their Aura.</li><li>You bless and cleanse Totems 8/9/10% faster.</li><li>You heal 8/9/10% faster.</li><li>You repair 8/9/10% faster.</li></ul><br><br>When the trial starts, you are more likely to be the Obsession.",
+  "desc_es": "Mientras seas la obsesión, cada 30 segundos, el asesino verá tu aura durante 4 segundos.<br><br>Mientras el asesino vea tu aura:<ul><li>Verás su aura.</li><li>Bendecirás y purificarás tótems un 8/9/10 % más rápido.</li><li>Te curarás un 8/9/10 % más rápido.</li><li>Repararás un 8/9/10 % más rápido.</li></ul><br><br>Cuando comienza la partida, es más probable que seas la obsesión."
+ },
+ "S49P02": {
+  "en": "ONE-TWO-THREE-FOUR!",
+  "es_juego": "¡UNO, DOS, TRES, CUATRO!",
+  "es_wiki": null,
+  "owner": "Vee Boonyasak",
+  "image": "/Game/UI/UMGAssets/Icons/Perks/Maple/T_UI_iconPerks_OneTwoThreeFour",
+  "icon_url": "https://deadbydaylight.wiki.gg/images/IconPerks_OneTwoThreeFour.png",
+  "file": "s49p02.png",
+  "desc_en": "While idle, use the Active Ability button 2 to perform, empowering all Survivors within 16m for up to 15s. While you are performing, other Survivors will see your Aura. You get special Skill Checks during that time: while healing or repairing, basic Skill Checks are 20% more likely to appear.<br><br>If you complete the performance, the effect ends after 90s. Cooldown: 110/100/90s.",
+  "desc_es": "Mientras estés inactivo, usa el botón de habilidad activa 2 para actuar, lo que potenciará a todos los supervivientes en un radio de 16 metros durante un máximo de 15 segundos. Mientras estés actuando, otros supervivientes verán tu aura. Durante ese tiempo, obtendrás pruebas de habilidad especiales: mientras cures o repares, habrá un 20 % más de probabilidad de que aparezcan pruebas de habilidad básicas.<br><br>Si completas la actuación, el efecto terminará 90 segundos después. Tiempo de recarga: 110/100/90 segundos."
+ },
+ "S30P01": {
+  "en": "Parental Guidance",
+  "es_juego": "Consejo paterno",
+  "es_wiki": "Consejo Paterno",
+  "owner": "Yoichi Asakawa",
+  "image": "/Game/UI/UMGAssets/Icons/Perks/Kepler/iconPerks_parentalGuidance",
+  "icon_url": "https://deadbydaylight.wiki.gg/images/IconPerks_parentalGuidance.png?62fe32",
+  "icon_size": [
+   256,
+   256
+  ],
+  "file": "s30p01.png",
+  "desc_en": "Whenever you stun the Killer, for 5/6/7s:<ul><li>You make no Grunts of Pain.</li><li>You leave no Pools of Blood.</li><li>You leave no Scratch Marks.</li></ul>",
+  "desc_es": "Cuando aturdas al asesino, durante 5/6/7 segundos:<ul><li>No emitirás gruñidos de dolor.</li><li>No dejarás charcos de sangre.</li><li>No dejarás marcas de arañazos.</li></ul>"
+ },
+ "RedHerring": {
+  "en": "Red Herring",
+  "es_juego": "Bulo",
+  "es_wiki": "Bulo",
+  "owner": "Zarina Kassir",
+  "image": "/Game/UI/UMGAssets/Icons/Perks/Ukraine/iconPerks_redHerring",
+  "icon_url": "https://deadbydaylight.wiki.gg/images/IconPerks_redHerring.png?8db0d1",
+  "icon_size": [
+   256,
+   256
+  ],
+  "file": "redherring.png",
+  "desc_en": "After you repair a Generator for at least 1s, you see its Aura.<br><br>When you hide in a Locker, the Killer is alerted to the Generator. Cooldown: 25/20/15s.",
+  "desc_es": "Después de reparar un generador durante al menos 1 segundos, verás su aura.<br><br>Cuando te escondas en una taquilla, el asesino recibirá una alerta de ese generador. Tiempo de recarga: 25/20/15 segundos."
+ },
+ "Diversion": {
+  "en": "Diversion",
+  "es_juego": "Distracción",
+  "es_wiki": "Distracción",
+  "owner": "Adam Francis",
+  "image": "/Game/UI/UMGAssets/Icons/Perks/Haiti/iconPerks_diversion",
+  "icon_url": "https://deadbydaylight.wiki.gg/images/IconPerks_diversion.png?88981a",
+  "icon_size": [
+   256,
+   256
+  ],
+  "file": "diversion.png",
+  "desc_en": "After hiding for 30/25/20s within the Killer's Terror Radius, while crouched and idle, use the Active Ability button 1 to throw a pebble 20m away:<ul><li>The Killer is alerted.</li><li>The pebble leaves Scratch Marks.</li></ul>",
+  "desc_es": "Tras esconderte durante 30/25/20 segundos dentro del radio de terror del asesino, estando de cuclillas e inactivo, usa el botón de habilidad activa 1 para lanzar una piedra a 20 metros de distancia:<ul><li>El asesino recibirá una alerta.</li><li>La piedra dejará marcas de arañazos.</li></ul>"
+ },
+ "S31P02": {
+  "en": "Residual Manifest",
+  "es_juego": "Manifestación residual",
+  "es_wiki": "Manifestación Residual",
+  "owner": "Haddie Kaur",
+  "image": "/Game/UI/UMGAssets/Icons/Perks/Meteor/iconPerks_ResidualManifest",
+  "icon_url": "https://deadbydaylight.wiki.gg/images/IconPerks_residualManifest.png?612bbb",
+  "file": "s31p02.png",
+  "desc_en": "Whenever you blind the Killer, they gain <b class=kw>Blindness</b> for 20/25/30s.<br><br>You can rummage Chests 1 time. The first time you rummage a Chest, it will contain an uncommon Flashlight.",
+  "desc_es": "Cuando ciegues al asesino, este sufrirá <b class=kw>Ceguera</b> durante 20/25/30 segundos.<br><br>Puedes rebuscar en los cofres 1 vez. La primera vez que rebusques en un cofre, este contendrá una linterna poco común."
+ },
+ "S26P02": {
+  "en": "Resurgence",
+  "es_juego": "Resurgimiento",
+  "es_wiki": "Resurgimiento",
+  "owner": "Jill Valentine",
+  "image": "/Game/UI/UMGAssets/Icons/Perks/Eclipse/iconPerks_Resurgence",
+  "icon_url": "https://deadbydaylight.wiki.gg/images/IconPerks_resurgence.png?b3bc7d",
+  "file": "s26p02.png",
+  "desc_en": "Whenever you are unhooked, you gain 50/60/70% healing progress.",
+  "desc_es": "Cada vez que te desenganchen, obtendrás un 50/60/70 % de progreso de curación."
+ },
+ "Self_Care": {
+  "en": "Self-Care",
+  "es_juego": "Autocuración",
+  "es_wiki": "Autocuración",
+  "owner": "Claudette Morel",
+  "image": "/Game/UI/UMGAssets/Icons/Perks/iconPerks_selfCare",
+  "icon_url": "https://deadbydaylight.wiki.gg/images/IconPerks_self-Care.png?f58526",
+  "icon_size": [
+   256,
+   256
+  ],
+  "file": "self-care.png",
+  "desc_en": "You can heal yourself, but 75/70/65% slower.",
+  "desc_es": "Podrás curarte, pero un 75/70/65 % más despacio."
+ },
+ "SecondWind": {
+  "en": "Second Wind",
+  "es_juego": "Segundo aliento",
+  "es_wiki": "Segundo Aliento",
+  "owner": "Steve Harrington",
+  "image": "/Game/UI/UMGAssets/Icons/Perks/Qatar/iconPerks_secondWind",
+  "icon_url": "https://deadbydaylight.wiki.gg/images/IconPerks_secondWind.png?628298",
+  "icon_size": [
+   256,
+   256
+  ],
+  "file": "secondwind.png",
+  "desc_en": "After you heal 1 Survivor, while not <b class=kw>Broken</b>, when you are unhooked, you gain <b class=kw>Broken</b>.<br><br>After 28/24/20s, if you are not downed, you are instantly healed.",
+  "desc_es": "Tras curar a 1 superviviente(s), si no sufres <b class=kw>Desesperanza</b>, cuando te desenganches, sufrirás <b class=kw>Desesperanza</b>.<br><br>Después de 28/24/20 segundos, si no te han derribado, te curarás al instante."
+ },
+ "Autodidact": {
+  "en": "Autodidact",
+  "es_juego": "Autodidacta",
+  "es_wiki": "Autodidacta",
+  "owner": "Adam Francis",
+  "image": "/Game/UI/UMGAssets/Icons/Perks/Haiti/iconPerks_autodidact",
+  "icon_url": "https://deadbydaylight.wiki.gg/images/IconPerks_autodidact.png?ec9985",
+  "icon_size": [
+   256,
+   256
+  ],
+  "file": "autodidact.png",
+  "desc_en": "You start the trial with 0 Tokens, up to 3/4/5, and your good basic healing Skill Checks give 15% less progress.<br><br>While healing another Survivor without a Med-Kit:<ul><li>Whenever you hit a basic Skill Check, you earn 1 token.</li><li>Whenever you hit a basic Skill Check, for each Token, you gain 15% more progress.</li><li>You cannot get great basic Skill Checks.</li></ul>",
+  "desc_es": "Empiezas la partida con 0 distintivos, hasta un máximo de 3/4/5, y tus pruebas de habilidad curativas básicas superadas otorgan un 15 % menos de progreso.<br><br>Al curar sin un botiquín:<ul><li>Cuando superes una prueba de habilidad básica, obtendrás 1 distintivo.</li><li>Cuando superes una prueba de habilidad básica, por cada distintivo, obtendrás un 15 % más de progreso.</li><li>No podrás lograr pruebas de habilidad básicas excelentes.</li></ul>"
+ },
+ "S37P01": {
+  "en": "Troubleshooter",
+  "es_juego": "Solucionador de problemas",
+  "es_wiki": null,
+  "owner": "Gabriel Soma",
+  "image": "/Game/UI/UMGAssets/Icons/Perks/Umbra/IconPerks_troubleshooter",
+  "icon_url": "https://deadbydaylight.wiki.gg/images/IconPerks_troubleshooter.png?662533",
+  "icon_size": [
+   256,
+   256
+  ],
+  "file": "s37p01.png",
+  "desc_en": "While chased by the Killer:<ul><li>You see the Aura of the Generator with the most progress.</li><li>Whenever you drop a Pallet, you see the Killer's Aura for 4/5/6s.</li></ul><br><br>When the Killer stops chasing you, this ends after 6/8/10s.",
+  "desc_es": "Mientras el asesino te persiga:<ul><li>Verás el aura del generador con más progreso.</li><li>Cuando derribes un palé, verás el aura del asesino durante 4/5/6 segundos.</li></ul><br><br>Cuando el asesino deje de perseguirte, esto terminará 6/8/10 segundos después."
+ },
+ "S52P03": {
+  "en": "Five Moves Ahead",
+  "es_juego": "Cinco pasos por delante",
+  "es_wiki": null,
+  "owner": "Kwon Tae-young",
+  "image": "/Game/UI/UMGAssets/Icons/Perks/Quiche/T_UI_iconsPerks_FiveMovesAhead",
+  "icon_url": "https://deadbydaylight.wiki.gg/images/IconsPerks_FiveMovesAhead.png?57a099",
+  "file": "s52p03.png",
+  "desc_en": "While you are in the Killer's Terror Radius or chased by the Killer:<ul><li>You see the Auras of the 5 closest Pallets.</li><li>After you drop a Pallet, you start moving 50% earlier.</li><li>Whenever you drop a Pallet, cooldown: 40/35/30s.</li></ul>",
+  "desc_es": "Cuando estés en el radio de terror del asesino o te esté persiguiendo:<ul><li>Verás las auras de 5 palés más cercanos.</li><li>Después de derribar un palé, empezarás a moverte un 50 % antes.</li><li>Cada vez que derribas un palé, el tiempo de recarga es de 40/35/30 segundos.</li></ul>"
+ },
+ "WakeUp": {
+  "en": "Wake Up!",
+  "es_juego": "¡Despierta!",
+  "es_wiki": "¡Despierta!",
+  "owner": "Quentin Smith",
+  "image": "/Game/UI/UMGAssets/Icons/Perks/England/iconPerks_wakeUp",
+  "icon_url": "https://deadbydaylight.wiki.gg/images/IconPerks_wakeUp.png?f96073",
+  "icon_size": [
+   256,
+   256
+  ],
+  "file": "wakeup.png",
+  "desc_en": "When all Generators are completed:<ul><li>You see the Auras of Exit Gate Switches.</li><li>While opening an Exit Gate, other Survivors see your Aura.</li><li>You open Exit Gates 8/9/10% faster, and an additional 20% faster for each other Survivor alive.</li></ul>",
+  "desc_es": "Cuando se completen todos los generadores:<ul><li>Verás las auras de los interruptores de las puertas de salida.</li><li>Al abrir una puerta de salida, otros supervivientes verán tu aura.</li><li>Abres las puertas de salida un 8/9/10 % más rápido, y un 20 % más rápido adicional por cada superviviente con vida.</li></ul>"
+ },
+ "SoleSurvivor": {
+  "en": "Sole Survivor",
+  "es_juego": "Solo quedo yo",
+  "es_wiki": "Solo Quedo Yo",
+  "owner": "Laurie Strode",
+  "image": "/Game/UI/UMGAssets/Icons/Perks/DLC2/iconPerks_soleSurvivor",
+  "icon_url": "https://deadbydaylight.wiki.gg/images/IconPerks_soleSurvivor.png?f0b7d4",
+  "icon_size": [
+   256,
+   256
+  ],
+  "file": "solesurvivor.png",
+  "desc_en": "Whenever you are hooked or complete a Generator, you earn 1 Token, up to 6.<br><br>For each Token, other Survivors open Exit Gates 10% faster.<br><br>When you are the last Survivor, if you have at least 3 Tokens:<ul><li>You can unlock the Hatch.</li><li>For each Token, the Killer cannot see your Aura for 6/8/10s.</li></ul>",
+  "desc_es": "Cada vez que te cuelguen o que completes un generador, obtienes 1 distintivo, hasta un máximo de 6.<br><br>Por cada distintivo, otros supervivientes abren las puertas de salida un 10 % más rápido.<br><br>Cuando seas el último superviviente, si tienes al menos 3 distintivos:<ul><li>Podrás desbloquear la trampilla.</li><li>Por cada distintivo, el asesino no podrá ver tu aura durante 6/8/10 segundos.</li></ul>"
+ },
+ "S51P02": {
+  "en": "We See You",
+  "es_juego": "Te vemos",
+  "es_wiki": null,
+  "owner": "Eleven",
+  "image": "/Game/UI/UMGAssets/Icons/Perks/Poutine/T_UI_iconsPerks_WeSeeYou",
+  "icon_url": "https://deadbydaylight.wiki.gg/images/T_UI_iconsPerks_WeSeeYou.png?6bb9d0",
+  "icon_size": [
+   256,
+   256
+  ],
+  "file": "s51p02.png",
+  "desc_en": "Whenever the Killer sees your Aura, you earn 1 Token. Cooldown: 10s.<br><br>When you have 4 Tokens, spend them all. Then, all Survivors see the Killer's Aura for 10/12.5/15s.",
+  "desc_es": "Cada vez que el asesino ve tu aura, obtienes 1 distintivo. Tiempo de recarga: 10 segundos.<br><br>Cuando tengas 4 distintivos, los gastas todos. A continuación, otros supervivientes y tú veréis el aura del asesino durante 10/12,5/15 segundos."
+ },
+ "S53P01": {
+  "en": "Wide Open Throttle",
+  "es_juego": "Acelerador a fondo",
+  "es_wiki": null,
+  "owner": "Shane Wiigwaas",
+  "image": "/Game/UI/UMGAssets/Icons/Perks/Sushi/T_UI_iconsPerks_WideOpenThrottle",
+  "icon_url": "https://deadbydaylight.wiki.gg/images/T_UI_iconsPerks_WideOpenThrottle.png?6c3bef",
+  "icon_size": [
+   256,
+   256
+  ],
+  "file": "s53p01.png",
+  "desc_en": "Whenever you fast-vault a Pallet:<ul><li>You gain 10/12.5/15% <b class=kw>Haste</b> for 3s.</li><li>The Pallet is reset, blocked for 60s, and all Survivors see its Aura for that time.</li></ul><br><br>Cooldown: 60s.",
+  "desc_es": "Cada vez que saltes rápidamente un palé:<ul><li>Obtienes un 10/12,5/15 % de <b class=kw>Celeridad</b> durante 3 segundos.</li><li>El palé se restablece, queda bloqueado durante 60 segundos y todos los supervivientes ven su aura durante ese tiempo.</li></ul><br><br>Tiempo de recarga: 60 segundos."
+ }
+}

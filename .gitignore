@@ -1,0 +1,6 @@
+fuentes/esc/
+fuentes/*.vtt
+fuentes/*.lua
+fuentes/steam.json
+fuentes/perks_*.json
+fuentes/chars_en.json
